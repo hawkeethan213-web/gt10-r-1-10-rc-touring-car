@@ -11,7 +11,7 @@ XF = 128.5
 XR = -128.5
 AXLES = (XF, XR)
 WHEEL_Y = 32.0
-WHEEL_Z = 87.0
+WHEEL_Z = 94.0
 TIRE_OD = 64.0
 TIRE_W = 26.0
 RIM_R = 26.0
@@ -20,35 +20,32 @@ RIM_INNER_R = 22.8
 # Independent front and rear double wishbones, identical Y/Z hardpoints.
 LOWER_INNER = (20.0, 48.0)     # Y,Z
 UPPER_INNER = (42.0, 43.0)
-LOWER_OUTER = (20.0, 74.0)     # LB on right; x = axle - 4
+LOWER_OUTER = (20.0, 74.0)     # LB on right; x = axle - 11
 UPPER_OUTER = (42.0, 69.0)     # UB on right
-BALL_X_OFFSET = -4.0
+BALL_X_OFFSET = -11.0
 # The printed hub barrel is coaxial with the wheel and 12 mm hex.
 HUB_X_OFFSET = 0.0
 INNER_X_OFFSET = 22.0
 ROD_SUPPORT_X = 32.0
 
 # Steering.
-# Front steering arms lead the axle.  S = (axle + 13, 22.2, +-72) clears the
 # side uprights and gives near-symmetric parallel steer when the bellcrank
 # pickups sit 10 mm behind its pivot axis.
 BODY_STEER_ARM_X = 13.0
-# Steering-arm pickup: ball stud is mounted below the arm/boss so the 5 mm
-# ball clears the printed material (boss bottom is Y=24).
-STEER_BALL = (22.2, 72.0)      # ball centre Y,Z on right
-BELLCRANK = (106.0, 20.0, 0.0) # X,Y,Z lower-arm pivot plane
+STEER_BALL = (56.0, 68.0)      # ball centre Y,Z on right
+BELLCRANK = (106.0, 59.0, 0.0) # X,Y,Z lower-arm pivot plane
 BELL_T = ((96.0, 16.0), (96.0, -16.0))     # X,Z right,left tie-rod inner pickups
-BELL_P = (92.0, -26.0)         # X,Z push-rod input pickup
-BELL_Y0, BELL_Y1 = 18.5, 23.5
-# Bellcrank ball studs are inserted from below; the ball centre sits below the
-# printed bellcrank plate (bottom Y=18.5) with 0.3 mm running clearance.
-BALL_PLANE_Y = 15.7
+BELL_P = (92.0, -26.0)
+INPUTS = {"sport": BELL_P, "fine": (92.0, -34.0)}         # X,Z push-rod input pickup
+BELL_Y0, BELL_Y1 = 56.5, 61.5
+PUSH_Y = 68.5
+BALL_PLANE_Y = 52.5
 SERVO_X = 45.0
 SERVO_Z = -38.0
-SERVO_OUT_Y = 14.5
-SERVO_BODY = ((35.0, 75.0), (-48.0, -28.0), (15.0, 55.0)) # X,Z,Y ranges
+SERVO_OUT_Y = 66.5
+SERVO_BODY = ((35.0, 75.0), (-48.0, -28.0), (24.0, 64.0)) # X,Z,Y ranges
 HORN_R = 7.5
-HORN_BALL = (45.0, 16.9, -45.5) # neutral horn points laterally; ball below horn plate
+HORN_BALL = (45.0, 70.5, -45.5) # neutral horn points laterally; ball below horn plate
 
 # Drive line / power.
 DIFF_Y = 32.0
@@ -72,14 +69,14 @@ MOTOR_R = 18.0
 MOTOR_ARCH_X = (-42.0, -4.0)
 SPUR_R = 20.0
 PINION_R = 8.0
-AXLE_HALFWIDTH = 87.0
+AXLE_HALFWIDTH = 94.0
 
 # Shock / tower.
 TOWER_X_OFFSET = 27.0
 # Eye centres sit just outside the printed tower and lower-arm boss faces,
 # with 0.2 mm axial clearance; the M3 bolts pass through boss + eye.
-SHOCK_TOP = (33.3, 74.5, 48.0)      # relative to axle X; Y,Z right
-SHOCK_LOWER = (20.8, 23.0, 60.0)    # relative to axle X; Y,Z right
+SHOCK_TOP = (41.8, 74.5, 48.0)      # relative to axle X; Y,Z right
+SHOCK_LOWER = (41.8, 23.0, 59.0)    # relative to axle X; Y,Z right
 SHOCK_BODY_R = 8.5
 SHOCK_EYE_R = 2.6
 SHOCK_REST = ((SHOCK_TOP[0]-SHOCK_LOWER[0])**2 + (SHOCK_TOP[1]-SHOCK_LOWER[1])**2 + (SHOCK_TOP[2]-SHOCK_LOWER[2])**2) ** 0.5
@@ -94,9 +91,9 @@ SPLICE_INSTALL_Y = 5.0
 SPLICE_INSTALL_Z = 68.0
 
 # Battery / electronics reference envelopes (mm).
-BATTERY = ((-92.0, 4.0), (13.0, 38.0), (-63.5, -16.5)) # 2S shorty hardcase nominal 96x25x47
+BATTERY = ((-78.0, 6.0), (13.0, 38.0), (-63.5, -16.5)) # 2S shorty hardcase nominal 96x25x47
 ESC = ((16.0, 58.0), (12.5, 41.5), (20.0, 52.0))
-RECEIVER = ((16.0, 61.0), (42.0, 57.0), (24.5, 47.5))
+RECEIVER = ((16.0, 61.0), (43.0, 58.0), (24.5, 47.5))
 
 # Printing colours used in previews only.
 COLORS = {

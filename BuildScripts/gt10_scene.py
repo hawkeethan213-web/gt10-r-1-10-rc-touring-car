@@ -42,9 +42,9 @@ def build_assembly(hardware=True):
                 for s in (1, -1):
                     r = rim_local()
                     if s > 0:
-                        r = r.translate((0, 0, 74.0))
+                        r = r.translate((0, 0, 81.0))
                     else:
-                        r = r.rotate((0, 180, 0)).translate((0, 0, -74.0))
+                        r = r.rotate((0, 180, 0)).translate((0, 0, -81.0))
                     r = r.translate((ax, WHEEL_Y, 0.0))
                     objs.append(dict(name=f"WH01_Rim_{'F' if ax>0 else 'R'}{'R' if s>0 else 'L'}", mesh=trimesh_of(r),
                                      color=rgb(print_color(key)), color_hex=print_color(key), group="printed", kind="print",

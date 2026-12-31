@@ -1,4 +1,4 @@
-﻿"""Check the shipped meshes, not just the nominal CSG dimensions."""
+"""Check the shipped meshes, not just the nominal CSG dimensions."""
 import argparse
 import json
 from collections import Counter
@@ -83,7 +83,7 @@ def read_delivery(root):
     return parts, {'single_3mf':len(parts),'plate_counts':counts,'min_xy_bbox_gap_mm':round(min(gaps),4),'stl_pairs':len(parts)}
 
 
-def measure(parts):
+def measure(parts, rim_origin=81):
     pins, bearings, issues = {}, {}, {}
     for axle, ax, frame in [('F', XF, 'front_subframe'), ('R', XR, 'rear_subframe')]:
         for side, sign in [('R',1),('L',-1)]:
@@ -91,7 +91,7 @@ def measure(parts):
             hub = parts['upright_'+corner]
             bearing = cyl_z(61*sign,78*sign,ax+HUB_X_OFFSET,WHEEL_Y,4.99,64)
             bearings[corner] = overlap(hub,bearing)
-            rim = parts['rim'].translate((ax+HUB_X_OFFSET,WHEEL_Y,74))
+            rim = parts['rim'].translate((ax+HUB_X_OFFSET,WHEEL_Y,rim_origin))
             if sign<0:
                 rim = rim.mirror((0,0,1))
             for name, (y,z) in [('lower',LOWER_INNER),('upper',UPPER_INNER)]:
@@ -114,8 +114,9 @@ def main():
     report = {'gauges':'64-sided inscribed cylinders: pin OD3 L78; bearing OD9.98 L17. Intersection volume rounded to 1e-6 mm3. Static only.', 'delivery':files, 'current':result}
     if args.baseline:
         old = {k:solid(trimesh.load_mesh(args.baseline/'Source/CAD_world'/(s+'_world.stl'))) for k,s,*_ in PRINT_PARTS}
-        report['baseline'] = measure(old)
+        report['baseline'] = measure(old,74)
     report['assembly_blocked'] = any(v>0 for row in result['static_intersections_mm3'].values() for v in row.values())
+    require(not report['assembly_blocked'], 'wheel end collision')
     print(json.dumps(report,ensure_ascii=False))
     (PROJECT/'Docs/GT10_assembly.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf8')
 

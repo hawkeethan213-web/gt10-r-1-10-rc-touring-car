@@ -173,8 +173,8 @@ def main():
     cols = [65.0, 160.0]
     for r in rows[:2]:
         pass
-    arm_plan = [("lower_FR", "SU01A_Lower_Front_R", 65.0, 38.0), ("lower_FL", "SU01A_Lower_Front_L", 155.0, 38.0),
-                ("lower_RR", "SU01B_Lower_Rear_R", 65.0, 82.0), ("lower_RL", "SU01B_Lower_Rear_L", 155.0, 82.0),
+    arm_plan = [("lower_FR", "SU01A_Lower_Front_R", 56.0, 38.0), ("lower_FL", "SU01A_Lower_Front_L", 143.0, 38.0),
+                ("lower_RR", "SU01B_Lower_Rear_R", 56.0, 82.0), ("lower_RL", "SU01B_Lower_Rear_L", 143.0, 82.0),
                 ("upper_FR", "SU02A_Upper_Front_R", 65.0, 127.0), ("upper_FL", "SU02A_Upper_Front_L", 155.0, 127.0),
                 ("upper_RR", "SU02B_Upper_Rear_R", 65.0, 171.0), ("upper_RL", "SU02B_Upper_Rear_L", 155.0, 171.0)]
     for key, name, tx, ty in arm_plan:
@@ -182,7 +182,7 @@ def main():
     # uprights: four small parts at bottom right in a 2x2 grid around x=203? Not enough; arms occupy y up to~190, width x±26 around155 =>181.
     # Put uprights in a column x=207? footprint 30x32 -> x 192..222, y rows maybe 40,80,120,160, width clear from arms col at x=155 ±26 =>181, gap11.
     for i, (key, name) in enumerate((("upright_FR", "SU03_Front_Upright_R"), ("upright_FL", "SU04_Front_Upright_L"), ("upright_RR", "SU05_Rear_Upright_R"), ("upright_RL", "SU06_Rear_Upright_L"))):
-        objs.append(add_obj(name, key, 207.0, 38.0 + i * 43.0))
+        objs.append(add_obj(name, key, 203.0, 35.0 + i * 51.0))
     plates.append(("GT10_Plate_03_Arms_Uprights_230x230", objs, {"Material": "PA6-CF / PETG-CF", "Nozzle": "0.4 mm", "Purpose": "Eight wishbones and four uprights"}))
     # Plate 4: rims (4), bellcrank (1), splice bars (4).
     objs = []

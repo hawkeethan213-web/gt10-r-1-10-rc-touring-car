@@ -23,12 +23,12 @@
         54.5,
         68.0
       ],
-      "world_volume_mm3": 150262.018,
-      "world_area_mm2": 59703.081,
+      "world_volume_mm3": 149961.364,
+      "world_area_mm2": 59809.156,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1310,
-        "triangles": 2672,
+        "vertices": 1334,
+        "triangles": 2720,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -51,12 +51,12 @@
           136.0,
           48.5
         ],
-        "volume_mm3": 150262.019,
-        "area_mm2": 59703.081,
+        "volume_mm3": 149961.365,
+        "area_mm2": 59809.156,
         "print_height_mm": 48.5
       },
-      "stl_sha256": "3976d1250e95dc9b206f96304e75cea5d482b8ebd2b09c9258aa6ba11091c6bd",
-      "stl_bytes": 133684
+      "stl_sha256": "d8ee2bb7c769af6b0d75c76417b121420228e9026fc273d7ab8c09ca58a8f56f",
+      "stl_bytes": 136084
     },
     "front_subframe": {
       "file": "F01_Front_Subframe",
@@ -68,16 +68,16 @@
         88.0,
         6.0,
         -68.0,
-        166.5,
-        82.0,
+        167.5,
+        81.0,
         68.0
       ],
-      "world_volume_mm3": 86234.461,
-      "world_area_mm2": 38667.592,
+      "world_volume_mm3": 85329.713,
+      "world_area_mm2": 37753.384,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1682,
-        "triangles": 3424,
+        "vertices": 1673,
+        "triangles": 3406,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -85,27 +85,27 @@
         "euler": -30,
         "bounds_mm": [
           [
-            -39.25,
+            -39.75,
             -68.0,
             0.0
           ],
           [
-            39.25,
+            39.75,
             68.0,
-            76.0
+            75.0
           ]
         ],
         "extents_mm": [
-          78.5,
+          79.5,
           136.0,
-          76.0
+          75.0
         ],
-        "volume_mm3": 86234.461,
-        "area_mm2": 38667.592,
-        "print_height_mm": 76.0
+        "volume_mm3": 85329.713,
+        "area_mm2": 37753.384,
+        "print_height_mm": 75.0
       },
-      "stl_sha256": "a812a4b69c7202ad65fbac70698a33e66721e2881faab219d074d1d1c85baee4",
-      "stl_bytes": 171284
+      "stl_sha256": "88e749a73f525fd19b30e521f413fe78dccad2e244589b0cd65deea67520f76c",
+      "stl_bytes": 170384
     },
     "rear_subframe": {
       "file": "R01_Rear_Subframe",
@@ -118,15 +118,15 @@
         6.0,
         -68.0,
         -88.0,
-        82.0,
+        81.0,
         68.0
       ],
-      "world_volume_mm3": 85956.303,
-      "world_area_mm2": 38390.909,
+      "world_volume_mm3": 83770.318,
+      "world_area_mm2": 36868.566,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1538,
-        "triangles": 3132,
+        "vertices": 1496,
+        "triangles": 3048,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -141,20 +141,20 @@
           [
             39.25,
             68.0,
-            76.0
+            75.0
           ]
         ],
         "extents_mm": [
           78.5,
           136.0,
-          76.0
+          75.0
         ],
-        "volume_mm3": 85956.303,
-        "area_mm2": 38390.909,
-        "print_height_mm": 76.0
+        "volume_mm3": 83770.317,
+        "area_mm2": 36868.566,
+        "print_height_mm": 75.0
       },
-      "stl_sha256": "6923cb7f776dbfc5d89467f86c0a7db510d845e7945b383e82382872f88be8c4",
-      "stl_bytes": 156684
+      "stl_sha256": "cb32ea8df4b2afb0f6eaa37caa7c0edf1cae41de48c417d728882799cad7a8c0",
+      "stl_bytes": 152484
     },
     "splice": {
       "file": "CH02_Splice_Bar",
@@ -213,18 +213,18 @@
       "color": "#888888",
       "world_bbox_mm": [
         102.0,
-        14.0,
+        14.5,
         42.5,
-        155.0,
-        28.5,
-        80.0
+        165.5,
+        27.3,
+        78.9
       ],
-      "world_volume_mm3": 5200.955,
-      "world_area_mm2": 3572.373,
+      "world_volume_mm3": 5031.921,
+      "world_area_mm2": 4083.015,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1764,
-        "triangles": 3536,
+        "vertices": 1722,
+        "triangles": 3452,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -232,27 +232,27 @@
         "euler": -4,
         "bounds_mm": [
           [
-            -26.5,
-            -18.75,
+            -31.75,
+            -18.2,
             0.0
           ],
           [
-            26.5,
-            18.75,
-            14.5
+            31.75,
+            18.2,
+            12.8
           ]
         ],
         "extents_mm": [
-          53.0,
-          37.5,
-          14.5
+          63.5,
+          36.4,
+          12.8
         ],
-        "volume_mm3": 5200.954,
-        "area_mm2": 3572.372,
-        "print_height_mm": 14.5
+        "volume_mm3": 5031.921,
+        "area_mm2": 4083.015,
+        "print_height_mm": 12.8
       },
-      "stl_sha256": "be99b3ecdabc1784574b8b3ae38038770a053e95f72bb7dcbd6cbc3c4efc5fdb",
-      "stl_bytes": 176884
+      "stl_sha256": "358bb000e489112d4d3f3c1890486f05a61fdbc0623876b53bedbbcc2afe1aec",
+      "stl_bytes": 172684
     },
     "lower_FL": {
       "file": "SU01A_Lower_Front_L",
@@ -262,18 +262,18 @@
       "color": "#888888",
       "world_bbox_mm": [
         102.0,
-        14.0,
-        -80.0,
-        155.0,
-        28.5,
+        14.5,
+        -78.9,
+        165.5,
+        27.3,
         -42.5
       ],
-      "world_volume_mm3": 5200.955,
-      "world_area_mm2": 3572.373,
+      "world_volume_mm3": 5031.921,
+      "world_area_mm2": 4083.015,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1764,
-        "triangles": 3536,
+        "vertices": 1722,
+        "triangles": 3452,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -281,27 +281,27 @@
         "euler": -4,
         "bounds_mm": [
           [
-            -26.5,
-            -18.75,
+            -31.75,
+            -18.2,
             0.0
           ],
           [
-            26.5,
-            18.75,
-            14.5
+            31.75,
+            18.2,
+            12.8
           ]
         ],
         "extents_mm": [
-          53.0,
-          37.5,
-          14.5
+          63.5,
+          36.4,
+          12.8
         ],
-        "volume_mm3": 5200.954,
-        "area_mm2": 3572.372,
-        "print_height_mm": 14.5
+        "volume_mm3": 5031.921,
+        "area_mm2": 4083.015,
+        "print_height_mm": 12.8
       },
-      "stl_sha256": "82d871d08dffa57d809f823f55db40a7d1a2bd170566571a6da87b876aa01598",
-      "stl_bytes": 176884
+      "stl_sha256": "5314e164c8634ce426ff56e449f3b8b092810a7a7caaa20021b0d2731fc48fca",
+      "stl_bytes": 172684
     },
     "lower_RR": {
       "file": "SU01B_Lower_Rear_R",
@@ -311,18 +311,18 @@
       "color": "#888888",
       "world_bbox_mm": [
         -155.0,
-        14.0,
+        14.5,
         42.5,
-        -102.0,
-        28.5,
-        80.0
+        -91.5,
+        27.3,
+        78.9
       ],
-      "world_volume_mm3": 5301.873,
-      "world_area_mm2": 3536.124,
+      "world_volume_mm3": 5160.079,
+      "world_area_mm2": 4036.509,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 822,
-        "triangles": 1656,
+        "vertices": 868,
+        "triangles": 1748,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -330,27 +330,27 @@
         "euler": -6,
         "bounds_mm": [
           [
-            -26.5,
-            -18.75,
+            -31.75,
+            -18.2,
             0.0
           ],
           [
-            26.5,
-            18.75,
-            14.5
+            31.75,
+            18.2,
+            12.8
           ]
         ],
         "extents_mm": [
-          53.0,
-          37.5,
-          14.5
+          63.5,
+          36.4,
+          12.8
         ],
-        "volume_mm3": 5301.872,
-        "area_mm2": 3536.123,
-        "print_height_mm": 14.5
+        "volume_mm3": 5160.079,
+        "area_mm2": 4036.508,
+        "print_height_mm": 12.8
       },
-      "stl_sha256": "4859d9cc0c95905f6274be415c8d19646439ec3a2201982eb819364b03c42565",
-      "stl_bytes": 82884
+      "stl_sha256": "b0646bd4868d6ee60ffc7bb7a6e88a8a55bb8a31cfe32219beb9f78159d4f6eb",
+      "stl_bytes": 87484
     },
     "lower_RL": {
       "file": "SU01B_Lower_Rear_L",
@@ -360,18 +360,18 @@
       "color": "#888888",
       "world_bbox_mm": [
         -155.0,
-        14.0,
-        -80.0,
-        -102.0,
-        28.5,
+        14.5,
+        -78.9,
+        -91.5,
+        27.3,
         -42.5
       ],
-      "world_volume_mm3": 5301.873,
-      "world_area_mm2": 3536.124,
+      "world_volume_mm3": 5160.079,
+      "world_area_mm2": 4036.509,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 822,
-        "triangles": 1656,
+        "vertices": 868,
+        "triangles": 1748,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -379,27 +379,27 @@
         "euler": -6,
         "bounds_mm": [
           [
-            -26.5,
-            -18.75,
+            -31.75,
+            -18.2,
             0.0
           ],
           [
-            26.5,
-            18.75,
-            14.5
+            31.75,
+            18.2,
+            12.8
           ]
         ],
         "extents_mm": [
-          53.0,
-          37.5,
-          14.5
+          63.5,
+          36.4,
+          12.8
         ],
-        "volume_mm3": 5301.872,
-        "area_mm2": 3536.123,
-        "print_height_mm": 14.5
+        "volume_mm3": 5160.079,
+        "area_mm2": 4036.508,
+        "print_height_mm": 12.8
       },
-      "stl_sha256": "58325897d081cdd2a7c083eaffbebf74f3af538d849e948ece85be23bca695bc",
-      "stl_bytes": 82884
+      "stl_sha256": "69869d47c7cc1f1ca5d077b157540065affeec9cfd5097307a4bf8b5552300d5",
+      "stl_bytes": 87484
     },
     "upper_FR": {
       "file": "SU02A_Upper_Front_R",
@@ -415,12 +415,12 @@
         48.0,
         75.0
       ],
-      "world_volume_mm3": 3586.819,
-      "world_area_mm2": 2776.507,
+      "world_volume_mm3": 3371.627,
+      "world_area_mm2": 2691.351,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1546,
-        "triangles": 3096,
+        "vertices": 1466,
+        "triangles": 2936,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -443,12 +443,12 @@
           37.2,
           12.0
         ],
-        "volume_mm3": 3586.818,
-        "area_mm2": 2776.506,
+        "volume_mm3": 3371.626,
+        "area_mm2": 2691.351,
         "print_height_mm": 12.0
       },
-      "stl_sha256": "07c81f50c90df752252e042e6ccdd9cfb8ce2134e4eac148deafe78da3f53439",
-      "stl_bytes": 154884
+      "stl_sha256": "19daac133a49bdcef1b140a6331aa36443272e5f6a4d139616920d34e1f3f093",
+      "stl_bytes": 146884
     },
     "upper_FL": {
       "file": "SU02A_Upper_Front_L",
@@ -464,12 +464,12 @@
         48.0,
         -37.8
       ],
-      "world_volume_mm3": 3586.819,
-      "world_area_mm2": 2776.507,
+      "world_volume_mm3": 3371.627,
+      "world_area_mm2": 2691.351,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1546,
-        "triangles": 3096,
+        "vertices": 1466,
+        "triangles": 2936,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -492,12 +492,12 @@
           37.2,
           12.0
         ],
-        "volume_mm3": 3586.818,
-        "area_mm2": 2776.506,
+        "volume_mm3": 3371.626,
+        "area_mm2": 2691.351,
         "print_height_mm": 12.0
       },
-      "stl_sha256": "bdc1a83966931b32e4a5d3d154a65fedbb570405e8bf53237cf51488c4d860be",
-      "stl_bytes": 154884
+      "stl_sha256": "7cd7b658d3663d2c725244e9b1a8f53305df59e90ae1c15d193103a1edc54d41",
+      "stl_bytes": 146884
     },
     "upper_RR": {
       "file": "SU02B_Upper_Rear_R",
@@ -513,12 +513,12 @@
         47.5,
         74.5
       ],
-      "world_volume_mm3": 3523.666,
-      "world_area_mm2": 2687.375,
+      "world_volume_mm3": 3313.999,
+      "world_area_mm2": 2603.47,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 604,
-        "triangles": 1216,
+        "vertices": 612,
+        "triangles": 1232,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -541,12 +541,12 @@
           36.7,
           11.0
         ],
-        "volume_mm3": 3523.666,
-        "area_mm2": 2687.374,
+        "volume_mm3": 3313.999,
+        "area_mm2": 2603.47,
         "print_height_mm": 11.0
       },
-      "stl_sha256": "afb122895c72ba9c9c4ee1436419e5efa0374fdd85777207df56cd895bf7a8a8",
-      "stl_bytes": 60884
+      "stl_sha256": "8ab5cf36038d83edffd06510436daa42e19cae90597e1e8f73e0fe83912c0828",
+      "stl_bytes": 61684
     },
     "upper_RL": {
       "file": "SU02B_Upper_Rear_L",
@@ -562,12 +562,12 @@
         47.5,
         -37.8
       ],
-      "world_volume_mm3": 3523.666,
-      "world_area_mm2": 2687.375,
+      "world_volume_mm3": 3313.999,
+      "world_area_mm2": 2603.47,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 604,
-        "triangles": 1216,
+        "vertices": 612,
+        "triangles": 1232,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -590,12 +590,12 @@
           36.7,
           11.0
         ],
-        "volume_mm3": 3523.666,
-        "area_mm2": 2687.374,
+        "volume_mm3": 3313.999,
+        "area_mm2": 2603.47,
         "print_height_mm": 11.0
       },
-      "stl_sha256": "fea7960ff45cd67cd8790bb8330b27291a3e9742c4ceeef09d269eed08ede562",
-      "stl_bytes": 60884
+      "stl_sha256": "537bdd450cde188252896743ef3a503bda14f384db51ad596a7c87dc0c8e05e5",
+      "stl_bytes": 61684
     },
     "upright_FR": {
       "file": "SU03_Front_Upright_R",
@@ -604,47 +604,47 @@
       "material": "PA6-CF / PETG-CF",
       "color": "#888888",
       "world_bbox_mm": [
-        120.0,
-        15.0,
+        114.1,
+        14.5,
         62.0,
-        145.0,
-        47.0,
-        79.0
+        145.3,
+        52.0,
+        79.5
       ],
-      "world_volume_mm3": 3702.808,
-      "world_area_mm2": 2651.378,
+      "world_volume_mm3": 4227.686,
+      "world_area_mm2": 3217.507,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 2798,
-        "triangles": 5604,
+        "vertices": 2933,
+        "triangles": 5870,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
         "components": 1,
-        "euler": -4,
+        "euler": -2,
         "bounds_mm": [
           [
-            -12.5,
-            -16.0,
+            -15.6,
+            -18.75,
             0.0
           ],
           [
-            12.5,
-            16.0,
-            17.0
+            15.6,
+            18.75,
+            17.5
           ]
         ],
         "extents_mm": [
-          25.0,
-          32.0,
-          17.0
+          31.2,
+          37.5,
+          17.5
         ],
-        "volume_mm3": 3702.808,
-        "area_mm2": 2651.378,
-        "print_height_mm": 17.0
+        "volume_mm3": 4227.686,
+        "area_mm2": 3217.507,
+        "print_height_mm": 17.5
       },
-      "stl_sha256": "aef91e7a5ead8ab663bb6702d9d7b46a189284f7b71bb1a85bb85c5a04c7231e",
-      "stl_bytes": 280284
+      "stl_sha256": "582a0d21c32c50e4c3d0ac58e38ac4f98e9ee886cbd2e6ca4fae0fcfa283e00b",
+      "stl_bytes": 293584
     },
     "upright_FL": {
       "file": "SU04_Front_Upright_L",
@@ -653,47 +653,47 @@
       "material": "PA6-CF / PETG-CF",
       "color": "#888888",
       "world_bbox_mm": [
-        120.0,
-        15.0,
-        -79.0,
-        145.0,
-        47.0,
+        114.1,
+        14.5,
+        -79.5,
+        145.3,
+        52.0,
         -62.0
       ],
-      "world_volume_mm3": 3702.808,
-      "world_area_mm2": 2651.378,
+      "world_volume_mm3": 4227.686,
+      "world_area_mm2": 3217.507,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 2798,
-        "triangles": 5604,
+        "vertices": 2933,
+        "triangles": 5870,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
         "components": 1,
-        "euler": -4,
+        "euler": -2,
         "bounds_mm": [
           [
-            -12.5,
-            -16.0,
+            -15.6,
+            -18.75,
             0.0
           ],
           [
-            12.5,
-            16.0,
-            17.0
+            15.6,
+            18.75,
+            17.5
           ]
         ],
         "extents_mm": [
-          25.0,
-          32.0,
-          17.0
+          31.2,
+          37.5,
+          17.5
         ],
-        "volume_mm3": 3702.808,
-        "area_mm2": 2651.378,
-        "print_height_mm": 17.0
+        "volume_mm3": 4227.686,
+        "area_mm2": 3217.507,
+        "print_height_mm": 17.5
       },
-      "stl_sha256": "cf802d0fa6b527cb416f2286d4899d71b96b8a0931fcac90d8233941a09dffc6",
-      "stl_bytes": 280284
+      "stl_sha256": "222bbd277f6f42c00313d1829f2524406dbc83b0e22233b1d688dd0e539433da",
+      "stl_bytes": 293584
     },
     "upright_RR": {
       "file": "SU05_Rear_Upright_R",
@@ -702,19 +702,19 @@
       "material": "PA6-CF / PETG-CF",
       "color": "#888888",
       "world_bbox_mm": [
-        -137.0,
-        15.0,
+        -136.1,
+        14.5,
         62.0,
-        -120.0,
+        -120.9,
         47.0,
-        79.0
+        79.5
       ],
-      "world_volume_mm3": 3074.177,
-      "world_area_mm2": 2241.593,
+      "world_volume_mm3": 3185.352,
+      "world_area_mm2": 2432.581,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 682,
-        "triangles": 1372,
+        "vertices": 732,
+        "triangles": 1472,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -722,27 +722,27 @@
         "euler": -4,
         "bounds_mm": [
           [
-            -8.5,
-            -16.0,
+            -7.6,
+            -16.25,
             0.0
           ],
           [
-            8.5,
-            16.0,
-            17.0
+            7.6,
+            16.25,
+            17.5
           ]
         ],
         "extents_mm": [
-          17.0,
-          32.0,
-          17.0
+          15.2,
+          32.5,
+          17.5
         ],
-        "volume_mm3": 3074.177,
-        "area_mm2": 2241.593,
-        "print_height_mm": 17.0
+        "volume_mm3": 3185.352,
+        "area_mm2": 2432.581,
+        "print_height_mm": 17.5
       },
-      "stl_sha256": "d95f04fb54338c5258d91217ed291fcf3e8bfffd0833cae4db1582dae3aaddb8",
-      "stl_bytes": 68684
+      "stl_sha256": "63642ca57d887b399338fa35a324ea675f41b75a4bdf956a0b25fb1aefd3d659",
+      "stl_bytes": 73684
     },
     "upright_RL": {
       "file": "SU06_Rear_Upright_L",
@@ -751,19 +751,19 @@
       "material": "PA6-CF / PETG-CF",
       "color": "#888888",
       "world_bbox_mm": [
-        -137.0,
-        15.0,
-        -79.0,
-        -120.0,
+        -136.1,
+        14.5,
+        -79.5,
+        -120.9,
         47.0,
         -62.0
       ],
-      "world_volume_mm3": 3074.177,
-      "world_area_mm2": 2241.593,
+      "world_volume_mm3": 3185.352,
+      "world_area_mm2": 2432.581,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 682,
-        "triangles": 1372,
+        "vertices": 732,
+        "triangles": 1472,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -771,27 +771,27 @@
         "euler": -4,
         "bounds_mm": [
           [
-            -8.5,
-            -16.0,
+            -7.6,
+            -16.25,
             0.0
           ],
           [
-            8.5,
-            16.0,
-            17.0
+            7.6,
+            16.25,
+            17.5
           ]
         ],
         "extents_mm": [
-          17.0,
-          32.0,
-          17.0
+          15.2,
+          32.5,
+          17.5
         ],
-        "volume_mm3": 3074.177,
-        "area_mm2": 2241.593,
-        "print_height_mm": 17.0
+        "volume_mm3": 3185.352,
+        "area_mm2": 2432.581,
+        "print_height_mm": 17.5
       },
-      "stl_sha256": "6b50756d29061ffb5c563c57ab64c53680ce0afe8236704b4d52ea90f7174ab3",
-      "stl_bytes": 68684
+      "stl_sha256": "35f842e4a55646ffadaf35039abe9c303345f0d190f1e6b50a5931043b68f6c4",
+      "stl_bytes": 73684
     },
     "bellcrank": {
       "file": "ST01_Bellcrank",
@@ -801,46 +801,46 @@
       "color": "#d34a36",
       "world_bbox_mm": [
         88.6,
-        18.3,
-        -29.4,
+        56.3,
+        -37.4,
         111.5,
-        23.7,
+        61.7,
         19.4
       ],
-      "world_volume_mm3": 1745.046,
-      "world_area_mm2": 1543.038,
+      "world_volume_mm3": 2103.0,
+      "world_area_mm2": 1855.41,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 682,
-        "triangles": 1376,
+        "vertices": 742,
+        "triangles": 1500,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
         "components": 1,
-        "euler": -6,
+        "euler": -8,
         "bounds_mm": [
           [
             -11.45,
-            -24.4,
+            -28.4,
             0.0
           ],
           [
             11.45,
-            24.4,
+            28.4,
             5.4
           ]
         ],
         "extents_mm": [
           22.9,
-          48.8,
+          56.8,
           5.4
         ],
-        "volume_mm3": 1745.046,
-        "area_mm2": 1543.038,
+        "volume_mm3": 2103.0,
+        "area_mm2": 1855.41,
         "print_height_mm": 5.4
       },
-      "stl_sha256": "0c6e67cb224f34bdeca68f43ae04cace869c904ed10f3bb8dfecbcb5a221c1cf",
-      "stl_bytes": 68884
+      "stl_sha256": "55267e73a70af75bbc775b3d9dbb748c3d06e7050a7814dc0fc4b13ccdadeead",
+      "stl_bytes": 75084
     },
     "rim": {
       "file": "WH01_Rim_52x26",
@@ -917,8 +917,8 @@
         136.0,
         48.5
       ],
-      "bytes": 23866,
-      "sha256": "f671ba106c57c87d991a27bce19c1474868e53cc324bba137a36c7392c63daca",
+      "bytes": 24354,
+      "sha256": "51c6b9edcc1bc5852dd65dd2821d5d9203d6436dca0f300ea5c8774643206d96",
       "description": "Chassis deck with motor saddles and servo shelf"
     },
     {
@@ -928,23 +928,23 @@
       "watertight": true,
       "bounds": [
         [
-          30.75,
+          30.25,
           47.0,
           0.0
         ],
         [
           203.25,
           183.0,
-          76.0
+          75.0
         ]
       ],
       "extents": [
-        172.5,
+        173.0,
         136.0,
-        76.0
+        75.0
       ],
-      "bytes": 56208,
-      "sha256": "0dbe208073a3ab9dfc95d0ae6cf217e69cccad3f98aff81c9157c4b71e5b36f3",
+      "bytes": 55872,
+      "sha256": "191cf64431f4c420c7b2e82b25a0503376dafbaa6cad900dd09e42afdde99f89",
       "description": "Suspension pivots, damper towers and differential cradles"
     },
     {
@@ -954,23 +954,23 @@
       "watertight": true,
       "bounds": [
         [
-          38.5,
-          19.25,
+          24.25,
+          16.25,
           0.0
         ],
         [
-          219.5,
-          189.35,
-          17.0
+          218.6,
+          204.25,
+          17.5
         ]
       ],
       "extents": [
-        181.0,
-        170.1,
-        17.0
+        194.35,
+        188.0,
+        17.5
       ],
-      "bytes": 304195,
-      "sha256": "099c9d8ebd59d264dc0eba18d0e13f6f385275d9ec479f3c84ca66b63b9c0570",
+      "bytes": 312756,
+      "sha256": "57079b9c833456837bbf04f95d4feea09672fc1a54a0b9b746325b22bf637abc",
       "description": "Eight wishbones and four uprights"
     },
     {
@@ -986,17 +986,17 @@
         ],
         [
           221.0,
-          184.4,
+          188.4,
           26.0
         ]
       ],
       "extents": [
         192.0,
-        155.4,
+        159.4,
         26.0
       ],
-      "bytes": 109656,
-      "sha256": "375890cd85feef1708ed7b4a8d4b91b7453e542c82835a557cc3d4fc9871020a",
+      "bytes": 110754,
+      "sha256": "ee1c298e9fb4dbe5e09cf91dab9ac4572afc428fc94814a74bf278c7a1fadceb",
       "description": "Four rims, steering bellcrank, four splice bars"
     }
   ],

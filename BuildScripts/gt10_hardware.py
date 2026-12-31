@@ -132,7 +132,7 @@ def build_hardware():
         (22.8, 8.5), (26.0, 8.2), (29.2, 7.2), (30.4, 4.5), (30.4, -4.5),
         (29.2, -7.2), (26.0, -8.2), (22.8, -8.5),
     ]
-    tire = M.Manifold.revolve(M.CrossSection([profile]), 96)
+    tire = M.Manifold.revolve(M.CrossSection([profile]), 96) - cyl_z(-14,14,0,0,26.05,128)
     tv, tf = mesh_of(tire)
     tire_mesh = trimesh.Trimesh(vertices=tv, faces=tf, process=True)
     for ax in AXLES:
@@ -145,20 +145,20 @@ def build_hardware():
         for s in (1, -1):
             tag = f"{'F' if ax>0 else 'R'}{'R' if s>0 else 'L'}"
             z0 = s * 60.0
-            # dogbone-side stub r2.0 from |z|60 to 77.2
-            add(f"Wheel_Axle_{tag}", cyl_between((ax, 32.0, s * 60.0), (ax, 32.0, s * 77.2), 2.0, 28), COLORS["steel"], "wheel", "Steel wheel axle stub 4 mm", "reference hardware")
-            for zc in (65.0, 72.0):
+            add(f"Wheel_Axle_{tag}", cyl_between((ax, 32.0, s * 60.0), (ax, 32.0, s * 84.2), 2.0, 28), COLORS["steel"], "wheel", "Steel wheel axle stub 4 mm", "reference hardware")
+            add(f"Axle_Spacer_{tag}", tube_z(min(s*77.1,s*84.2),max(s*77.1,s*84.2),ax,32,3.1,2.05,48), COLORS["steel"], "wheel", "7.1 mm axle spacer")
+            for zc in (65.0, 75.0):
                 add(f"Wheel_Bearing_{tag}_{int(zc)}", tube_z(s * zc - 2.0, s * zc + 2.0, ax, 32.0, 5.0, 2.05, 32), COLORS["bearing"], "wheel", "Ball bearing 10 x 4 x 4 mm (sealed)", "purchased")
             # 12 mm hex adapter: across flats 12 -> circumradius 6.928; the printed
             # rim pocket is 12.2 mm across flats (0.2 mm diametral running clearance).
-            add(f"Hex_12mm_{tag}", cyl_z(s * 77.25 if s > 0 else -84.15, 84.15 if s > 0 else -77.25, ax, 32.0, 6.9282, 24), COLORS["steel"], "wheel", "12 mm hex adapter", "purchased")
+            add(f"Hex_12mm_{tag}", (cyl_z(s*84.25,s*91.15,ax,32,6.9282,6) - cyl_z(s*83,s*92,ax,32,2.1,40)), COLORS["steel"], "wheel", "12 mm hex adapter", "purchased")
             # M4 wheel screw shank and pan head (from outside)
             if s > 0:
-                add(f"Wheel_Screw_{tag}", cyl_z(84.0, 95.2, ax, 32.0, 2.0, 24), COLORS["steel"], "wheel", "M4 x 12 wheel screw / axle cap", "purchased")
-                add(f"Wheel_ScrewHead_{tag}", cyl_z(95.2, 97.2, ax, 32.0, 3.4, 24), COLORS["steel"], "wheel", "M4 wheel screw pan head", "purchased")
+                add(f"Wheel_Screw_{tag}", cyl_z(91.0, 102.2, ax, 32.0, 2.0, 24), COLORS["steel"], "wheel", "M4 x 12 wheel screw / axle cap", "purchased")
+                add(f"Wheel_ScrewHead_{tag}", cyl_z(102.2, 104.2, ax, 32.0, 3.4, 24), COLORS["steel"], "wheel", "M4 wheel screw pan head", "purchased")
             else:
-                add(f"Wheel_Screw_{tag}", cyl_z(-95.2, -84.0, ax, 32.0, 2.0, 24), COLORS["steel"], "wheel", "M4 x 12 wheel screw / axle cap", "purchased")
-                add(f"Wheel_ScrewHead_{tag}", cyl_z(-97.2, -95.2, ax, 32.0, 3.4, 24), COLORS["steel"], "wheel", "M4 wheel screw pan head", "purchased")
+                add(f"Wheel_Screw_{tag}", cyl_z(-102.2, -91.0, ax, 32.0, 2.0, 24), COLORS["steel"], "wheel", "M4 x 12 wheel screw / axle cap", "purchased")
+                add(f"Wheel_ScrewHead_{tag}", cyl_z(-104.2, -102.2, ax, 32.0, 3.4, 24), COLORS["steel"], "wheel", "M4 wheel screw pan head", "purchased")
 
     # ---------------- Drive train: central shaft, spur, pinion, diffs ----------------
     add("Central_Driveshaft", cyl_x(-119.0, 119.0, 32.0, 0.0, 2.5, 24), COLORS["steel"], "drivetrain", "Steel central driveshaft 5 mm", "reference hardware")
@@ -189,7 +189,6 @@ def build_hardware():
         add(f"Diff_Housing_{tag}", T_of(cyl_z(-16.0, 16.0, ax, 32.0, 17.5, 48)), COLORS["diff"], "drivetrain", "Gear differential housing approx. dia 35 x 32 mm", "purchased envelope")
         add(f"Diff_Cover_{tag}_L", T_of(cyl_z(-17.2, -16.0, ax, 32.0, 17.0, 48)), "#596066", "drivetrain", "Differential end cover", "reference")
         add(f"Diff_Cover_{tag}_R", T_of(cyl_z(16.0, 17.2, ax, 32.0, 17.0, 48)), "#596066", "drivetrain", "Differential end cover", "reference")
-        # ring gear on housing, world x=ax plane -> gear in XY plane (Z axis)
         rt, rr = 20.5 + 0.0, 15.5
         poly = []
         for k in range(40):
@@ -200,9 +199,8 @@ def build_hardware():
         add(f"Diff_RingGear_{tag}", T_of(prism_xy(poly, -6.0, -1.0)), COLORS["spur"], "drivetrain", "Differential ring gear 40T schematic", "reference geometry")
         # output shafts + outdrive cups on both sides
         for s in (1, -1):
-            add(f"Diff_Outdrive_{tag}_{s:+d}", T_of(cyl_z(16.0, 27.5, ax, 32.0, 4.9, 24)), COLORS["steel"], "drivetrain", "Differential outdrive shaft 9.8 mm", "reference")
+            add(f"Diff_Outdrive_{tag}_{s:+d}", T_of(cyl_z(s*16.0, s*27.5, ax, 32.0, 4.9, 24)), COLORS["steel"], "drivetrain", "Differential outdrive shaft 9.8 mm", "reference")
             add(f"Diff_OutdriveCup_{tag}_{s:+d}", T_of(cyl_z(s * 25.5 - (2.5 if s < 0 else 0), s * 25.5 + (2.5 if s > 0 else 0), ax, 32.0, 7.2, 32)), "#33383d", "drivetrain", "Outdrive cup (dogbone socket)", "reference")
-        # hanger bearings at z=+-23.5, OD 15 fits printed r7.55 seat
         for s in (1, -1):
             add(f"Diff_Bearing_{tag}_{s:+d}", tube_z(s * 23.5 - 2.0, s * 23.5 + 2.0, ax, 32.0, 7.5, 4.95, 32), COLORS["bearing"], "drivetrain", "Differential support bearing OD 15 mm", "purchased")
 
@@ -225,19 +223,18 @@ def build_hardware():
             side = "R" if s > 0 else "L"
             # inner pivots: axis X, from ax-36 to ax+36; r1.5 steel pin with M3 look
             for y, z, nm in ((20.0, s * 48.0, "Lower"), (42.0, s * 43.0, "Upper")):
-                add(f"Pivot_Pin_{tag}_{nm}_{side}", cyl_x(ax - 36.0, ax + 36.0, y, z, 1.5, 20), COLORS["steel"], "suspension_hardware", "M3 x 70 pivot pin / cut screw + locknut", "purchased/reference")
+                add(f"Pivot_Pin_{tag}_{nm}_{side}", cyl_x(ax - 36.0, ax + 36.0, y, z, 1.5, 20), COLORS["steel"], "suspension_hardware", "Ø3 x 72 pivot pin / cut screw + locknut", "purchased/reference")
                 add(f"Pivot_Head_{tag}_{nm}_{side}_R", cyl_x(ax + 35.0, ax + 37.0, y, z, 2.7, 16), "#737b84", "suspension_hardware", "M3 socket cap head bearing on subframe outer post", "reference")
                 add(f"Pivot_Nut_{tag}_{nm}_{side}_L", cyl_x(ax - 37.0, ax - 35.0, y, z, 2.75, 16), "#9ba3aa", "suspension_hardware", "M3 nylon-insert locknut bearing on subframe outer post", "reference")
     # Rear outer hinge: a plain 3 mm steel pin on the X axis.  The arm boss
-    # (x=-9..+1) and upright lug (x=+1.2..+8) float on it with 0.2 mm radial
     # clearance; shaft collars retain the pin axially without clamping the joint.
     for ax in (XR,):
         for s in (1, -1):
             side = "R" if s > 0 else "L"
             for y, z, nm in ((20.0, s * 74.0, "Lower"), (42.0, s * 69.0, "Upper")):
-                add(f"Rear_Hinge_Pin_{nm}_{side}", cyl_x(ax - 10.5, ax + 9.0, y, z, 1.5, 20), COLORS["steel"], "suspension_hardware", "Ø3 x 20 mm steel hinge pin, rear outboard joint", "purchased/reference")
-                add(f"Rear_Hinge_CollarIn_{nm}_{side}", tube_x(ax - 12.7, ax - 10.5, y, z, 2.7, 1.5, 20), "#737b84", "suspension_hardware", "3 mm bore shaft collar with set screw (inboard)", "purchased/reference")
-                add(f"Rear_Hinge_CollarOut_{nm}_{side}", tube_x(ax + 9.0, ax + 11.2, y, z, 2.7, 1.5, 20), "#737b84", "suspension_hardware", "3 mm bore shaft collar with set screw (outboard)", "purchased/reference")
+                add(f"Rear_Hinge_Pin_{nm}_{side}", cyl_x(ax - 21.0, ax + 9.0, y, z, 1.5, 20), COLORS["steel"], "suspension_hardware", "Ø3 x 30 mm steel hinge pin, rear outboard joint", "purchased/reference")
+                add(f"Rear_Hinge_CollarIn_{nm}_{side}", tube_x(ax - 21.0, ax - 18.8, y, z, 2.7, 1.5, 20), "#737b84", "suspension_hardware", "3 mm bore shaft collar with set screw (inboard)", "purchased/reference")
+                add(f"Rear_Hinge_CollarOut_{nm}_{side}", tube_x(ax + 6.5, ax + 8.7, y, z, 2.7, 1.5, 20), "#737b84", "suspension_hardware", "3 mm bore shaft collar with set screw (outboard)", "purchased/reference")
 
     # ---------------- Coilover dampers (four) ----------------
     for ax in AXLES:
@@ -265,35 +262,31 @@ def build_hardware():
             # with a 0.2 mm axial gap.  The bolt passes through boss + eye and
             # clamps the eye's outer race to the arm/tower (the eye ball/eyelet
             # itself pivots in the usual way).
-            for nm, C, start, length_desc in (("Lower", H, ax + 6.0, "M3 x 20"), ("Upper", U, ax + 23.5, "M3 x 16")):
+            for nm, C, start, length_desc in (("Lower", H, ax + 6.0, "M3 x 45"), ("Upper", U, ax + 28.0, "M3 x 20")):
                 add(f"Shock_Bolt_{tag}_{side}_{nm}", cyl_x(start, C[0] + 4.2, C[1], C[2], 1.5, 20), COLORS["steel"], "suspension_hardware", f"{length_desc} shock mounting bolt (boss + eye stack)", "purchased/reference")
                 add(f"Shock_BoltHead_{tag}_{side}_{nm}", cyl_x(start - 1.6, start, C[1], C[2], 2.7, 16), "#737b84", "suspension_hardware", "M3 socket cap head", "reference")
                 add(f"Shock_BoltNut_{tag}_{side}_{nm}", cyl_x(C[0] + 2.6, C[0] + 4.4, C[1], C[2], 2.75, 16), "#9ba3aa", "suspension_hardware", "M3 nylon locknut outboard of shock eye", "reference")
     # ---------------- Steering: bellcrank pivot, ball studs, servo, horn, links ----------------
     # Bellcrank pivot: smooth Ø3 pin retained in the fixed subframe post; the
     # bellcrank runs on the pin and is retained by a shaft collar above it.
-    add("Bellcrank_Pivot_Pin", cyl_y(3.0, 24.2, 106.0, 0.0, 1.5, 20), COLORS["steel"], "steering", "Ø3 x 22 mm steel bellcrank pivot pin, threadlocked in subframe post", "purchased/reference")
-    add("Bellcrank_Pivot_Head", cyl_y(1.5, 3.2, 106.0, 0.0, 2.7, 20), "#737b84", "steering", "Pin head under subframe base", "reference")
-    add("Bellcrank_Pivot_Collar", tube_y(23.8, 26.0, 106.0, 0.0, 2.7, 1.5, 20), "#737b84", "steering", "3 mm bore shaft collar above bellcrank (free play, not clamped)", "purchased/reference")
-    # Ball studs at T+,T-,P are mounted from below: ball centre y=15.7,
-    # 0.3 mm below the bellcrank bottom face (Y=18.5), shank up through plate.
+    add("Bellcrank_Pivot_Pin", cyl_y(42.0, 64.2, 106.0, 0.0, 1.5, 20), COLORS["steel"], "steering", "Ø3 x 22 mm steel bellcrank pivot pin, threadlocked in subframe post", "purchased/reference")
+    add("Bellcrank_Pivot_Head", cyl_y(40.5, 42.0, 106.0, 0.0, 2.7, 20), "#737b84", "steering", "Pin head under subframe base", "reference")
+    add("Bellcrank_Pivot_Collar", tube_y(61.9, 64.0, 106.0, 0.0, 2.7, 1.5, 20), "#737b84", "steering", "3 mm bore shaft collar above bellcrank (free play, not clamped)", "purchased/reference")
     for nm, X, Z in (("T_R", BELL_T[0][0], BELL_T[0][1]), ("T_L", BELL_T[1][0], BELL_T[1][1]),
                      ("P", BELL_P[0], BELL_P[1])):
-        add(f"BallStud_{nm}", ball((X, BALL_PLANE_Y, Z), 2.5, 2), COLORS["steel"], "steering", "M3 ball stud, 5 mm ball", "purchased/reference")
-        add(f"BallStud_Shank_{nm}", cyl_y(BALL_PLANE_Y, 25.6, X, Z, 1.5, 18), COLORS["steel"], "steering", "Ball stud threaded shank through bellcrank", "reference")
-        add(f"BallStud_Nut_{nm}", cyl_y(23.6, 25.6, X, Z, 2.7, 16), "#9ba3aa", "steering", "M3 locknut on top of bellcrank", "reference")
+        y = PUSH_Y if nm == "P" else BALL_PLANE_Y
+        add(f"BallStud_{nm}", ball((X, y, Z), 2.5, 2), COLORS["steel"], "steering", "M3 ball stud, 5 mm ball", "purchased/reference")
+        add(f"BallStud_Shank_{nm}", cyl_y(54.5 if nm=="P" else y, y if nm=="P" else 64.0, X, Z, 1.5, 18), COLORS["steel"], "steering", "Ball stud threaded shank through bellcrank", "reference")
+        add(f"BallStud_Nut_{nm}", cyl_y(54.5 if nm=="P" else 61.5, 56.5 if nm=="P" else 64.0, X, Z, 2.7, 16), "#9ba3aa", "steering", "M3 locknut on top of bellcrank", "reference")
     # servo horn / servo output
     Hx, Hy, Hz = HORN_BALL
-    # Horn is below the raised, inverted servo body: plate y19.6..21.2; ball
-    # centre is below it at y16.9, clear of the deck and the body.
-    add("Servo_Horn", T_of(prism_xz(capsule((SERVO_X, SERVO_Z), (Hx, Hz), 2.2), 19.6, 21.2)), "#273f66", "steering", "Servo horn pointing laterally to the neutral ball at 7.5 mm radius", "reference")
-    add("Servo_Horn_Hub", T_of(cyl_y(19.2, 24.0, SERVO_X, SERVO_Z, 3.6, 28)), "#3f5f8a", "steering", "Servo horn hub / output spline", "reference")
+    add("Servo_Horn", T_of(prism_xz(capsule((SERVO_X, SERVO_Z), (Hx, Hz), 2.2), 65.4, 67.0)), "#273f66", "steering", "Servo horn pointing laterally to the neutral ball at 7.5 mm radius", "reference")
+    add("Servo_Horn_Hub", T_of(cyl_y(64.0, 67.0, SERVO_X, SERVO_Z, 3.6, 28)), "#3f5f8a", "steering", "Servo horn hub / output spline", "reference")
     add("Servo_Horn_Ball", ball((Hx, Hy, Hz), 2.5, 2), COLORS["steel"], "steering", "M3 ball stud at servo horn", "purchased/reference")
-    add("Servo_Horn_BallShank", cyl_y(Hy, 22.3, Hx, Hz, 1.5, 18), COLORS["steel"], "steering", "Horn ball stud shank through horn", "reference")
-    add("Servo_Horn_BallNut", cyl_y(21.2, 22.9, Hx, Hz, 2.7, 16), "#9ba3aa", "steering", "M3 locknut on horn ball stud, clear below servo body", "reference")
-    # Servo body is raised on four 6 mm standoffs so the inverted output/horn
+    add("Servo_Horn_BallShank", cyl_y(65.0, Hy, Hx, Hz, 1.5, 18), COLORS["steel"], "steering", "Horn ball stud shank through horn", "reference")
+    add("Servo_Horn_BallNut", cyl_y(64.3, 65.4, Hx, Hz, 2.7, 16), "#9ba3aa", "steering", "M3 locknut on horn ball stud, clear below servo body", "reference")
     # and its ball stud have clearance over the deck; ears sit at body bottom.
-    add("Servo_Body", T_of(box(35.0, 75.0, 24.0, 64.0, -48.0, -28.0)), COLORS["servo"], "electronics", "Standard servo approx. 40 x 20 x 40 mm, inverted on 6 mm standoffs", "purchased envelope")
+    add("Servo_Body", T_of(box(35.0, 75.0, 24.0, 64.0, -48.0, -28.0)), COLORS["servo"], "electronics", "Standard servo approx. 40 x 20 x 40 mm, output up on 6 mm standoffs", "purchased envelope")
     for i, x0 in enumerate((27.0, 75.0)):
         xs = 30.0 if i == 0 else 80.0
         add(f"Servo_MountEar_{i}", T_of(box(x0, x0 + 8.0, 24.0, 26.4, -41.0, -35.0)), COLORS["servo"], "electronics", "Servo mounting ear (inverted)", "reference envelope")
@@ -310,9 +303,9 @@ def build_hardware():
     # receiver short antenna whip (visual)
     add("Receiver_Antenna", tube_path([(30.0, 57.0, 30.0), (31.0, 66.0, 29.5), (34.0, 72.0, 29.0)], 0.8, 8), "#111111", "electronics", "Receiver antenna tube (visual)", "visual")
     add("Battery_2S_Shorty", T_of(box(BATTERY[0][0], BATTERY[0][1], BATTERY[1][0], BATTERY[1][1], BATTERY[2][0], BATTERY[2][1])), COLORS["battery"], "electronics", "2S shorty hardcase LiPo 7.4 V approx. 96 x 47 x 25 mm", "purchased envelope")
-    add("Battery_Label", T_of(box(-80.0, -50.0, 38.0, 38.35, -56.0, -24.0)), "#d9dde1", "electronics", "Battery label patch (visual)", "visual")
+    add("Battery_Label", T_of(box(-76.0, -50.0, 38.0, 38.35, -56.0, -24.0)), "#d9dde1", "electronics", "Battery label patch (visual)", "visual")
     # Velcro straps x=-70 and -14, width 18 (x c+-9), thickness .8, top y38..38.8, sides z -64.2/-15.8
-    for i, xc in enumerate((-70.0, -14.0)):
+    for i, xc in enumerate((-66.0, -14.0)):
         for nm, (x0, x1, y0, y1, z0, z1) in {
             "Top": (xc - 9.0, xc + 9.0, 38.0, 38.8, -64.2, -15.8),
             "Left": (xc - 9.0, xc + 9.0, 13.2, 38.8, -64.2, -63.4),
@@ -334,19 +327,18 @@ def build_hardware():
         # ball cups around endpoints
         for nm, C in (("A", A), ("B", B)):
             add(f"{name}_Cup_{nm}", ball(C, 3.0, 2), "#20252b", "steering", "Ball cup end (visual envelope)", "reference")
-    # Tie rods: bellcrank T (ball below crank) -> steering-arm ball below arm.
     for s in (1, -1):
         side = "R" if s > 0 else "L"
         T = np.array([BELL_T[0][0] if s > 0 else BELL_T[1][0], BALL_PLANE_Y,
                       BELL_T[0][1] if s > 0 else BELL_T[1][1]])
-        S = np.array([XF + BODY_STEER_ARM_X, 22.2, s * 72.0])
+        S = np.array([XF + BODY_STEER_ARM_X, 56.0, s * 68.0])
         link(f"TieRod_Front_{side}", T, S, 1.5, COLORS["tie"])
         # ball stud at steering arm S, ball just under arm, shank up through y32
         add(f"SteerArm_BallStud_{side}", ball(S, 2.5, 2), COLORS["steel"], "steering", "M3 ball stud at steering arm (ball below arm)", "purchased/reference")
-        add(f"SteerArm_BallShank_{side}", cyl_y(22.2, 33.5, S[0], S[2], 1.5, 18), COLORS["steel"], "steering", "Steering arm ball stud shank and locknut", "reference")
-        add(f"SteerArm_BallNut_{side}", cyl_y(32.0, 34.2, S[0], S[2], 2.7, 16), "#9ba3aa", "steering", "M3 locknut on top of steering arm", "reference")
+        add(f"SteerArm_BallShank_{side}", cyl_y(28.0, 56.0, S[0], S[2], 1.5, 18), COLORS["steel"], "steering", "Steering arm ball stud shank and locknut", "reference")
+        add(f"SteerArm_BallNut_{side}", cyl_y(28.5, 31.0, S[0], S[2], 2.7, 16), "#9ba3aa", "steering", "M3 locknut on top of steering arm", "reference")
     # pushrod servo horn -> bellcrank P
-    HP = np.array(HORN_BALL); P = np.array([BELL_P[0], BALL_PLANE_Y, BELL_P[1]])
+    HP = np.array(HORN_BALL); P = np.array([BELL_P[0], PUSH_Y, BELL_P[1]])
     link("PushRod", HP, P, 1.5, COLORS["tie"])
     return objs
 
