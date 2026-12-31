@@ -219,12 +219,12 @@
         28.5,
         80.0
       ],
-      "world_volume_mm3": 5537.375,
-      "world_area_mm2": 3751.29,
+      "world_volume_mm3": 5200.955,
+      "world_area_mm2": 3572.373,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1763,
-        "triangles": 3534,
+        "vertices": 1764,
+        "triangles": 3536,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -247,12 +247,12 @@
           37.5,
           14.5
         ],
-        "volume_mm3": 5537.374,
-        "area_mm2": 3751.29,
+        "volume_mm3": 5200.954,
+        "area_mm2": 3572.372,
         "print_height_mm": 14.5
       },
-      "stl_sha256": "696224fd51453b4b7f21ed4b283de7826add39568e1fc0a23b59714d206bbf59",
-      "stl_bytes": 176784
+      "stl_sha256": "be99b3ecdabc1784574b8b3ae38038770a053e95f72bb7dcbd6cbc3c4efc5fdb",
+      "stl_bytes": 176884
     },
     "lower_FL": {
       "file": "SU01A_Lower_Front_L",
@@ -268,12 +268,12 @@
         28.5,
         -42.5
       ],
-      "world_volume_mm3": 5537.375,
-      "world_area_mm2": 3751.29,
+      "world_volume_mm3": 5200.955,
+      "world_area_mm2": 3572.373,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1763,
-        "triangles": 3534,
+        "vertices": 1764,
+        "triangles": 3536,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -296,12 +296,12 @@
           37.5,
           14.5
         ],
-        "volume_mm3": 5537.374,
-        "area_mm2": 3751.29,
+        "volume_mm3": 5200.954,
+        "area_mm2": 3572.372,
         "print_height_mm": 14.5
       },
-      "stl_sha256": "c3ca78ac7fe3175fae4d242883dd99a274ce9b5e3376092aef74ec21457a5480",
-      "stl_bytes": 176784
+      "stl_sha256": "82d871d08dffa57d809f823f55db40a7d1a2bd170566571a6da87b876aa01598",
+      "stl_bytes": 176884
     },
     "lower_RR": {
       "file": "SU01B_Lower_Rear_R",
@@ -317,8 +317,8 @@
         28.5,
         80.0
       ],
-      "world_volume_mm3": 5638.293,
-      "world_area_mm2": 3715.041,
+      "world_volume_mm3": 5301.873,
+      "world_area_mm2": 3536.124,
       "world_bodies": 1,
       "mesh": {
         "vertices": 822,
@@ -345,11 +345,11 @@
           37.5,
           14.5
         ],
-        "volume_mm3": 5638.292,
-        "area_mm2": 3715.041,
+        "volume_mm3": 5301.872,
+        "area_mm2": 3536.123,
         "print_height_mm": 14.5
       },
-      "stl_sha256": "12ade04e72928a1dddcc027793ba70097419786f521a539bb484a244d1988359",
+      "stl_sha256": "4859d9cc0c95905f6274be415c8d19646439ec3a2201982eb819364b03c42565",
       "stl_bytes": 82884
     },
     "lower_RL": {
@@ -366,8 +366,8 @@
         28.5,
         -42.5
       ],
-      "world_volume_mm3": 5638.293,
-      "world_area_mm2": 3715.041,
+      "world_volume_mm3": 5301.873,
+      "world_area_mm2": 3536.124,
       "world_bodies": 1,
       "mesh": {
         "vertices": 822,
@@ -394,11 +394,11 @@
           37.5,
           14.5
         ],
-        "volume_mm3": 5638.292,
-        "area_mm2": 3715.041,
+        "volume_mm3": 5301.872,
+        "area_mm2": 3536.123,
         "print_height_mm": 14.5
       },
-      "stl_sha256": "64b1ae8469640e9b6ae3ec9486adcf94ce05aa93f887f5a33c30486ad9a1d9a5",
+      "stl_sha256": "58325897d081cdd2a7c083eaffbebf74f3af538d849e948ece85be23bca695bc",
       "stl_bytes": 82884
     },
     "upper_FR": {
@@ -415,12 +415,12 @@
         48.0,
         75.0
       ],
-      "world_volume_mm3": 3883.712,
-      "world_area_mm2": 2964.861,
+      "world_volume_mm3": 3586.819,
+      "world_area_mm2": 2776.507,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1545,
-        "triangles": 3094,
+        "vertices": 1546,
+        "triangles": 3096,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -443,12 +443,12 @@
           37.2,
           12.0
         ],
-        "volume_mm3": 3883.712,
-        "area_mm2": 2964.861,
+        "volume_mm3": 3586.818,
+        "area_mm2": 2776.506,
         "print_height_mm": 12.0
       },
-      "stl_sha256": "0313dbcfca5db174830b2b7699fb72192837f51db18d8577da8c0b2524ba5dd5",
-      "stl_bytes": 154784
+      "stl_sha256": "07c81f50c90df752252e042e6ccdd9cfb8ce2134e4eac148deafe78da3f53439",
+      "stl_bytes": 154884
     },
     "upper_FL": {
       "file": "SU02A_Upper_Front_L",
@@ -464,12 +464,12 @@
         48.0,
         -37.8
       ],
-      "world_volume_mm3": 3883.712,
-      "world_area_mm2": 2964.861,
+      "world_volume_mm3": 3586.819,
+      "world_area_mm2": 2776.507,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 1545,
-        "triangles": 3094,
+        "vertices": 1546,
+        "triangles": 3096,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -492,12 +492,12 @@
           37.2,
           12.0
         ],
-        "volume_mm3": 3883.712,
-        "area_mm2": 2964.861,
+        "volume_mm3": 3586.818,
+        "area_mm2": 2776.506,
         "print_height_mm": 12.0
       },
-      "stl_sha256": "cf1c13a4b50af85c02d1ba04376f2f64faa3199fc409f6ff84954245be0e248a",
-      "stl_bytes": 154784
+      "stl_sha256": "bdc1a83966931b32e4a5d3d154a65fedbb570405e8bf53237cf51488c4d860be",
+      "stl_bytes": 154884
     },
     "upper_RR": {
       "file": "SU02B_Upper_Rear_R",
@@ -513,8 +513,8 @@
         47.5,
         74.5
       ],
-      "world_volume_mm3": 3820.559,
-      "world_area_mm2": 2875.729,
+      "world_volume_mm3": 3523.666,
+      "world_area_mm2": 2687.375,
       "world_bodies": 1,
       "mesh": {
         "vertices": 604,
@@ -541,11 +541,11 @@
           36.7,
           11.0
         ],
-        "volume_mm3": 3820.559,
-        "area_mm2": 2875.729,
+        "volume_mm3": 3523.666,
+        "area_mm2": 2687.374,
         "print_height_mm": 11.0
       },
-      "stl_sha256": "dc6e4ec7431c49500a4bc21ead541f426e81f722498f030f914219c8676fd319",
+      "stl_sha256": "afb122895c72ba9c9c4ee1436419e5efa0374fdd85777207df56cd895bf7a8a8",
       "stl_bytes": 60884
     },
     "upper_RL": {
@@ -562,8 +562,8 @@
         47.5,
         -37.8
       ],
-      "world_volume_mm3": 3820.559,
-      "world_area_mm2": 2875.729,
+      "world_volume_mm3": 3523.666,
+      "world_area_mm2": 2687.375,
       "world_bodies": 1,
       "mesh": {
         "vertices": 604,
@@ -590,11 +590,11 @@
           36.7,
           11.0
         ],
-        "volume_mm3": 3820.559,
-        "area_mm2": 2875.729,
+        "volume_mm3": 3523.666,
+        "area_mm2": 2687.374,
         "print_height_mm": 11.0
       },
-      "stl_sha256": "27454baf1a6554641182330927fc24ae284c59d0c878e3ec0bcc41a612a640e2",
+      "stl_sha256": "fea7960ff45cd67cd8790bb8330b27291a3e9742c4ceeef09d269eed08ede562",
       "stl_bytes": 60884
     },
     "upright_FR": {
@@ -611,12 +611,12 @@
         47.0,
         79.0
       ],
-      "world_volume_mm3": 3775.084,
-      "world_area_mm2": 2682.398,
+      "world_volume_mm3": 3702.808,
+      "world_area_mm2": 2651.378,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 2809,
-        "triangles": 5626,
+        "vertices": 2798,
+        "triangles": 5604,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -639,12 +639,12 @@
           32.0,
           17.0
         ],
-        "volume_mm3": 3775.084,
-        "area_mm2": 2682.398,
+        "volume_mm3": 3702.808,
+        "area_mm2": 2651.378,
         "print_height_mm": 17.0
       },
-      "stl_sha256": "d2c2c8d6e77f38a15d87eb9e5696725cd92e75b289c2b15cf77407fac882b406",
-      "stl_bytes": 281384
+      "stl_sha256": "aef91e7a5ead8ab663bb6702d9d7b46a189284f7b71bb1a85bb85c5a04c7231e",
+      "stl_bytes": 280284
     },
     "upright_FL": {
       "file": "SU04_Front_Upright_L",
@@ -660,12 +660,12 @@
         47.0,
         -62.0
       ],
-      "world_volume_mm3": 3775.084,
-      "world_area_mm2": 2682.398,
+      "world_volume_mm3": 3702.808,
+      "world_area_mm2": 2651.378,
       "world_bodies": 1,
       "mesh": {
-        "vertices": 2809,
-        "triangles": 5626,
+        "vertices": 2798,
+        "triangles": 5604,
         "watertight": true,
         "winding_consistent": true,
         "volume_positive": true,
@@ -688,12 +688,12 @@
           32.0,
           17.0
         ],
-        "volume_mm3": 3775.084,
-        "area_mm2": 2682.398,
+        "volume_mm3": 3702.808,
+        "area_mm2": 2651.378,
         "print_height_mm": 17.0
       },
-      "stl_sha256": "2cc07efb4afef42b18abdb8c9d108e5ee035a834730eb3e5947adeb5883821c6",
-      "stl_bytes": 281384
+      "stl_sha256": "cf802d0fa6b527cb416f2286d4899d71b96b8a0931fcac90d8233941a09dffc6",
+      "stl_bytes": 280284
     },
     "upright_RR": {
       "file": "SU05_Rear_Upright_R",
@@ -918,7 +918,7 @@
         48.5
       ],
       "bytes": 23866,
-      "sha256": "f4380f855c778bfe67920e329e75cc7607533caa78026b046ca9bea4ab713074",
+      "sha256": "f671ba106c57c87d991a27bce19c1474868e53cc324bba137a36c7392c63daca",
       "description": "Chassis deck with motor saddles and servo shelf"
     },
     {
@@ -944,7 +944,7 @@
         76.0
       ],
       "bytes": 56208,
-      "sha256": "471b791363ef902361d3a115752a14e954c30267aaee01fb19615777f590604e",
+      "sha256": "0dbe208073a3ab9dfc95d0ae6cf217e69cccad3f98aff81c9157c4b71e5b36f3",
       "description": "Suspension pivots, damper towers and differential cradles"
     },
     {
@@ -969,8 +969,8 @@
         170.1,
         17.0
       ],
-      "bytes": 304524,
-      "sha256": "feb2f714d60fa156cf73509ba81048babcfbfc109bf7eea2eb9fd73e6635bd83",
+      "bytes": 304195,
+      "sha256": "099c9d8ebd59d264dc0eba18d0e13f6f385275d9ec479f3c84ca66b63b9c0570",
       "description": "Eight wishbones and four uprights"
     },
     {
@@ -996,7 +996,7 @@
         26.0
       ],
       "bytes": 109656,
-      "sha256": "3bdccdccac791e02d244ea601e6805a8de78ac77cf370040d6538a18d5848ebd",
+      "sha256": "375890cd85feef1708ed7b4a8d4b91b7453e542c82835a557cc3d4fc9871020a",
       "description": "Four rims, steering bellcrank, four splice bars"
     }
   ],

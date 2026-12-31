@@ -1,0 +1,167 @@
+{
+  "gauges": "64-sided inscribed cylinders: pin OD3 L78; bearing OD9.98 L17. Intersection volume rounded to 1e-6 mm3. Static only.",
+  "delivery": {
+    "single_3mf": 18,
+    "plate_counts": [
+      1,
+      2,
+      12,
+      9
+    ],
+    "min_xy_bbox_gap_mm": 6.5,
+    "stl_pairs": 18
+  },
+  "current": {
+    "pin_mm3": {
+      "lower_FR": {
+        "arm": 0.0,
+        "frame": 0.0
+      },
+      "upper_FR": {
+        "arm": 0.0,
+        "frame": 0.0
+      },
+      "lower_FL": {
+        "arm": 0.0,
+        "frame": 0.0
+      },
+      "upper_FL": {
+        "arm": 0.0,
+        "frame": 0.0
+      },
+      "lower_RR": {
+        "arm": 0.0,
+        "frame": 0.0
+      },
+      "upper_RR": {
+        "arm": 0.0,
+        "frame": 0.0
+      },
+      "lower_RL": {
+        "arm": 0.0,
+        "frame": 0.0
+      },
+      "upper_RL": {
+        "arm": 0.0,
+        "frame": 0.0
+      }
+    },
+    "hub_mm3": {
+      "FR": 0.0,
+      "FL": 0.0,
+      "RR": 0.0,
+      "RL": 0.0
+    },
+    "static_intersections_mm3": {
+      "lower_FR": {
+        "upright": 75.026358,
+        "rim": 14.855425
+      },
+      "upper_FR": {
+        "upright": 185.510344,
+        "rim": 0.0
+      },
+      "lower_FL": {
+        "upright": 75.026358,
+        "rim": 14.855425
+      },
+      "upper_FL": {
+        "upright": 185.510346,
+        "rim": 0.0
+      },
+      "lower_RR": {
+        "upright": 75.275379,
+        "rim": 14.855425
+      },
+      "upper_RR": {
+        "upright": 172.57251,
+        "rim": 0.0
+      },
+      "lower_RL": {
+        "upright": 75.275379,
+        "rim": 14.855425
+      },
+      "upper_RL": {
+        "upright": 172.572514,
+        "rim": 0.0
+      }
+    }
+  },
+  "baseline": {
+    "pin_mm3": {
+      "lower_FR": {
+        "arm": 112.915746,
+        "frame": 0.0
+      },
+      "upper_FR": {
+        "arm": 112.915746,
+        "frame": 0.0
+      },
+      "lower_FL": {
+        "arm": 112.915746,
+        "frame": 0.0
+      },
+      "upper_FL": {
+        "arm": 112.915746,
+        "frame": 0.0
+      },
+      "lower_RR": {
+        "arm": 112.915746,
+        "frame": 0.0
+      },
+      "upper_RR": {
+        "arm": 112.915746,
+        "frame": 0.0
+      },
+      "lower_RL": {
+        "arm": 112.915746,
+        "frame": 0.0
+      },
+      "upper_RL": {
+        "arm": 112.915746,
+        "frame": 0.0
+      }
+    },
+    "hub_mm3": {
+      "FR": 71.904204,
+      "FL": 71.904198,
+      "RR": 0.0,
+      "RL": 0.0
+    },
+    "static_intersections_mm3": {
+      "lower_FR": {
+        "upright": 75.026358,
+        "rim": 14.855425
+      },
+      "upper_FR": {
+        "upright": 185.510344,
+        "rim": 0.0
+      },
+      "lower_FL": {
+        "upright": 75.026358,
+        "rim": 14.855425
+      },
+      "upper_FL": {
+        "upright": 185.510346,
+        "rim": 0.0
+      },
+      "lower_RR": {
+        "upright": 75.275379,
+        "rim": 14.855425
+      },
+      "upper_RR": {
+        "upright": 172.57251,
+        "rim": 0.0
+      },
+      "lower_RL": {
+        "upright": 75.275379,
+        "rim": 14.855425
+      },
+      "upper_RL": {
+        "upright": 172.572514,
+        "rim": 0.0
+      }
+    }
+  },
+  "assembly_blocked": true
+}

@@ -1,5 +1,7 @@
 # GT10-R · 1:10 可跑四驱比例旅行车
 
+**v1.1 装配修订**　8 个摆臂内耳之间开避空槽，前转向节在转向臂融合后贯穿加工轴承孔。静态数字试装仍发现摆臂外端与转向节、下臂与轮辋重叠，整车装配受阻。当前交付适合局部试件，请暂缓整车打印与通电。
+
 **可 3D 打印的四轮双叉臂悬架 × 四驱轴传动 × 前桥舵机转向**
 
 > **设计阶段交付｜可打印几何与数字验证**
@@ -13,7 +15,7 @@
 
 | 我想…… | 打开 |
 |---|---|
-| **直接打印全套** | [`3MF/GT10_Plate_01_Deck_230x230.3mf`](GT10-R_1-10_RC_Touring_Car/3MF/GT10_Plate_01_Deck_230x230.3mf)、[`Plate_02`](GT10-R_1-10_RC_Touring_Car/3MF/GT10_Plate_02_Subframes_230x230.3mf)、[`Plate_03`](GT10-R_1-10_RC_Touring_Car/3MF/GT10_Plate_03_Arms_Uprights_230x230.3mf)、[`Plate_04`](GT10-R_1-10_RC_Touring_Car/3MF/GT10_Plate_04_Rims_Bellcrank_Splices_230x230.3mf)（4 盘，230×230 mm） |
+| **查看全套拼盘** | [`3MF/GT10_Plate_01_Deck_230x230.3mf`](GT10-R_1-10_RC_Touring_Car/3MF/GT10_Plate_01_Deck_230x230.3mf)、[`Plate_02`](GT10-R_1-10_RC_Touring_Car/3MF/GT10_Plate_02_Subframes_230x230.3mf)、[`Plate_03`](GT10-R_1-10_RC_Touring_Car/3MF/GT10_Plate_03_Arms_Uprights_230x230.3mf)、[`Plate_04`](GT10-R_1-10_RC_Touring_Car/3MF/GT10_Plate_04_Rims_Bellcrank_Splices_230x230.3mf)（4 盘，230×230 mm） |
 | 只补打某个零件 | [`3MF/` 内 18 个单件 3MF](GT10-R_1-10_RC_Touring_Car/3MF) 或 [`STL/`](GT10-R_1-10_RC_Touring_Car/STL)；文件与数量见[打印件清单](GT10-R_1-10_RC_Touring_Car/Docs/Design_and_Print_Guide.md#1-打印件清单) |
 | 了解怎么切片、选材、装配、调间隙 | **[中文设计/打印/装配指南](GT10-R_1-10_RC_Touring_Car/Docs/Design_and_Print_Guide.md)** |
 | 买哪些标准件/电子件 | [BOM 与采购建议](GT10-R_1-10_RC_Touring_Car/Docs/BOM.md)（硬件是参考包络，采购前必须实测实物） |
@@ -43,7 +45,7 @@
 
 | 检查项 | 结果 |
 |---|---|
-| 18 种打印件网格 | 全部 **watertight（封闭流形）**、正向体积、**单一连通体**；18 种单件净体积 **396.60 cm³**，按数量计 24 件总净体积 **459.42 cm³** |
+| 18 种打印件网格 | 全部 **watertight（封闭流形）**、正向体积、**单一连通体**；18 种单件净体积 **393.92 cm³**，按数量计 24 件总净体积 **456.74 cm³** |
 | 3MF | 18 个单件 + 4 个拼盘，Core 1.0、毫米单位；单件与拼盘全部回读为正确几何；各盘长宽 ≤ **192.0 × 170.1 mm**、最高 **76.0 mm**（均 < 230×230） |
 | 前/后悬架运动学 | 下臂 −8°…+8° 扫掠：轮心竖直行程 **−3.62 … +3.62 mm**（总约 7.24 mm，全尺寸等效约 72 mm）；下臂半径 26 mm；减振器眼距 **52.67 ← 54.34 → 56.02 mm** |
 | 前轮转向 | 舵机几何可行范围 **±44°**（尝试 ±45° 时超出）、建议首次通电 EPA **±30°**；表中 ±40° 时仍满足拉杆长度闭合，最大建模主销转角 **22.42°**、最大前轮转角 **21.84°**（该模型接近过中心奇点，不应使用到极限） |
@@ -90,6 +92,7 @@ python -m pip install -r BuildScripts/requirements.txt
 python BuildScripts/gt10_hardware.py       # 重建参考硬件/电子包络
 python BuildScripts/gt10_export.py         # 重建打印件、STL、3MF 与网格校验
 python BuildScripts/gt10_validation.py     # 重算悬架/转向/配合/网格摘要
+python BuildScripts/check_assembly.py      # 回读交付，检查贯穿销和轴承通道
 python BuildScripts/render_gt10.py         # 重渲 Preview（较慢，约 1 分钟）
 ```
 
@@ -112,3 +115,5 @@ python BuildScripts/render_gt10.py         # 重渲 Preview（较慢，约 1 分
 ## 版本
 
 - `v1.0`（2026-12-31）：GT10-R 数字设计首发。GT10-style 独立 RC 工程；18/24 打印件、4 盘、悬架/转向数字验证、文档与发布脚本。
+
+- v1.1 修订的 10 个零件均在第 3 盘。旧版预览图仅作结构示意。[装配干涉报告](GT10-R_1-10_RC_Touring_Car/Docs/GT10_assembly.json)

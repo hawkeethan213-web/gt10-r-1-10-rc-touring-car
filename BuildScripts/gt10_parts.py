@@ -12,6 +12,15 @@ def _mirror_z(solid, side):
 # ---------------------------------------------------------------------------
 # Suspension links
 # ---------------------------------------------------------------------------
+def clear_inner_pivot(solid, ax, pivot, eye_half_width):
+    y, z = pivot
+    # Open the web between the two eyes so it cannot foul the continuous pin
+    # or leave a thin roof over an enclosed horizontal bore.
+    span = INNER_X_OFFSET - eye_half_width
+    solid -= box(ax - span, ax + span, y - 6, y + 6, z - 6, z + 2.5)
+    return solid - cyl_x(ax - ROD_SUPPORT_X, ax + ROD_SUPPORT_X, y, z, 1.70)
+
+
 def lower_arm(ax, side=1):
     poly = [(-24, 48), (24, 48), (13, 56), (4, 67), (-4, 74), (-10, 67), (-18, 56)]
     body = prism_xz([(ax + x, z) for x, z in poly], 18.0, 22.0)
@@ -30,8 +39,7 @@ def lower_arm(ax, side=1):
     # not a spherical bearing.  The printed upright rear lug sits at x+1..+8.
     s -= cyl_x(ax - 12, ax + 4, LOWER_OUTER[0], LOWER_OUTER[1], 1.70)
     s -= cyl_x(ax + 2, ax + 21, 23.0, 60.0, 1.65)
-    for dx in (-INNER_X_OFFSET, INNER_X_OFFSET):
-        s -= cyl_x(ax + dx - 6, ax + dx + 6, LOWER_INNER[0], LOWER_INNER[1], 1.70)
+    s = clear_inner_pivot(s, ax, LOWER_INNER, 4.5)
     return _mirror_z(s, side)
 
 
@@ -44,8 +52,7 @@ def upper_arm(ax, side=1):
     parts.append(cyl_x(ax - 9, ax + 1, UPPER_OUTER[0], UPPER_OUTER[1], 5.5))
     s = fuse_all(parts)
     s -= cyl_x(ax - 12, ax + 4, UPPER_OUTER[0], UPPER_OUTER[1], 1.70)
-    for dx in (-INNER_X_OFFSET, INNER_X_OFFSET):
-        s -= cyl_x(ax + dx - 6, ax + dx + 6, UPPER_INNER[0], UPPER_INNER[1], 1.70)
+    s = clear_inner_pivot(s, ax, UPPER_INNER, 4.0)
     return _mirror_z(s, side)
 
 
@@ -66,8 +73,7 @@ def lower_front_arm(ax, side=1):
     parts.append(box(ax + 4, ax + 15, 18.5, 23.5, 55.0, 62.0))
     s = fuse_all(parts)
     s -= cyl_x(ax + 2, ax + 21, 23.0, 60.0, 1.65)
-    for dx in (-INNER_X_OFFSET, INNER_X_OFFSET):
-        s -= cyl_x(ax + dx - 6, ax + dx + 6, LOWER_INNER[0], LOWER_INNER[1], 1.70)
+    s = clear_inner_pivot(s, ax, LOWER_INNER, 4.5)
     # Spherical cavity R3.55 at ball centre (ax-2, 20, 74), with a 6.4 mm
     # diameter snap throat open to the inboard face and clearance for 25 deg tilt.
     s -= sphere(ax - 2.0, LOWER_OUTER[0], LOWER_OUTER[1], 3.55, 64)
@@ -84,8 +90,7 @@ def upper_front_arm(ax, side=1):
         parts.append(cyl_x(ax + dx - 4.0, ax + dx + 4.0, UPPER_INNER[0], UPPER_INNER[1], 5.2))
     parts.append(cyl_x(ax - 9, ax + 1, UPPER_OUTER[0], UPPER_OUTER[1], 6.0))
     s = fuse_all(parts)
-    for dx in (-INNER_X_OFFSET, INNER_X_OFFSET):
-        s -= cyl_x(ax + dx - 6, ax + dx + 6, UPPER_INNER[0], UPPER_INNER[1], 1.70)
+    s = clear_inner_pivot(s, ax, UPPER_INNER, 4.0)
     s -= sphere(ax - 2.0, UPPER_OUTER[0], UPPER_OUTER[1], 3.55, 64)
     s -= cyl_x(ax + 0.5, ax + 2.0, UPPER_OUTER[0], UPPER_OUTER[1], 3.20, 48)
     return _mirror_z(s, side)
@@ -111,6 +116,8 @@ def upright_front(ax, side=1):
     parts.append(prism_xz(capsule(A, B, 3.0), 25.0, 31.0))
     parts.append(cyl_y(24.0, 32.0, B[0], B[1], 3.5))
     s = fuse_all(parts)
+    # Cut last so the steering lug cannot obstruct bearing insertion.
+    s -= cyl_z(61.0, 78.0, hx, WHEEL_Y, 5.0, 64)
     s -= cyl_y(23.0, 33.0, ax + BODY_STEER_ARM_X, STEER_BALL[1], 1.65)
     return _mirror_z(s, side)
 

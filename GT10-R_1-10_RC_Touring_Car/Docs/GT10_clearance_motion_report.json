@@ -1,7 +1,7 @@
 {
   "schema": "GT10-R-validation/1",
   "units": "mm, degrees",
-  "generated": "2026-12-31 14:50:01",
+  "generated": "2026-12-31 15:15:01",
   "scope": [
     "Geometry / kinematic verification of the printable GT10-R rolling chassis. Not a physical build, crash, fatigue or load test.",
     "Bump model: rigid parallelogram double wishbones; wheel travel is translation of the upright in the Y-Z plane.",
@@ -2271,12 +2271,12 @@
     "printed_copies": 24,
     "all_watertight": true,
     "all_single_component": true,
-    "total_solid_volume_mm3": 396597.365,
-    "total_solid_volume_cm3": 396.597,
+    "total_solid_volume_mm3": 393919.561,
+    "total_solid_volume_cm3": 393.92,
     "plate_count": 4
   },
   "trace": {
     "script": "_build/gt10_validation.py",
-    "runtime_s": 0.039
+    "runtime_s": 0.028
   }
 }
