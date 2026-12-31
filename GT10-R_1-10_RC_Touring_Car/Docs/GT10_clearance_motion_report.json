@@ -1,0 +1,2282 @@
+{
+  "schema": "GT10-R-validation/1",
+  "units": "mm, degrees",
+  "generated": "2026-12-31 14:50:01",
+  "scope": [
+    "Geometry / kinematic verification of the printable GT10-R rolling chassis. Not a physical build, crash, fatigue or load test.",
+    "Bump model: rigid parallelogram double wishbones; wheel travel is translation of the upright in the Y-Z plane.",
+    "Steering model: bellcrank + pushrod + two tie rods + inclined kingpin axes; arms held at ride height."
+  ],
+  "suspension": {
+    "sweep_deg": [
+      -8,
+      8
+    ],
+    "arm_radius_mm": 26.0,
+    "locus": "circular arc around lower inner pivot (Y20,Z48)",
+    "wheel_center_rest_yz_mm": [
+      32.0,
+      87.0
+    ],
+    "shock_rest_length_mm": 54.3369,
+    "rows": [
+      {
+        "arm_angle_deg": -8,
+        "wheel_center_y_mm": 28.3815,
+        "wheel_center_z_mm": 86.747,
+        "wheel_travel_mm": -3.6185,
+        "wheel_lateral_mm": -0.253,
+        "shock_lower_eye_y_mm": 21.3007,
+        "shock_lower_eye_z_mm": 60.3007,
+        "shock_length_mm": 56.0154
+      },
+      {
+        "arm_angle_deg": -7,
+        "wheel_center_y_mm": 28.8314,
+        "wheel_center_z_mm": 86.8062,
+        "wheel_travel_mm": -3.1686,
+        "wheel_lateral_mm": -0.1938,
+        "shock_lower_eye_y_mm": 21.5152,
+        "shock_lower_eye_z_mm": 60.2762,
+        "shock_length_mm": 55.8063
+      },
+      {
+        "arm_angle_deg": -6,
+        "wheel_center_y_mm": 29.2823,
+        "wheel_center_z_mm": 86.8576,
+        "wheel_travel_mm": -2.7177,
+        "wheel_lateral_mm": -0.1424,
+        "shock_lower_eye_y_mm": 21.7292,
+        "shock_lower_eye_z_mm": 60.2478,
+        "shock_length_mm": 55.5969
+      },
+      {
+        "arm_angle_deg": -5,
+        "wheel_center_y_mm": 29.734,
+        "wheel_center_z_mm": 86.9011,
+        "wheel_travel_mm": -2.266,
+        "wheel_lateral_mm": -0.0989,
+        "shock_lower_eye_y_mm": 21.9427,
+        "shock_lower_eye_z_mm": 60.2158,
+        "shock_length_mm": 55.3872
+      },
+      {
+        "arm_angle_deg": -4,
+        "wheel_center_y_mm": 30.1863,
+        "wheel_center_z_mm": 86.9367,
+        "wheel_travel_mm": -1.8137,
+        "wheel_lateral_mm": -0.0633,
+        "shock_lower_eye_y_mm": 22.1556,
+        "shock_lower_eye_z_mm": 60.18,
+        "shock_length_mm": 55.1773
+      },
+      {
+        "arm_angle_deg": -3,
+        "wheel_center_y_mm": 30.6393,
+        "wheel_center_z_mm": 86.9644,
+        "wheel_travel_mm": -1.3607,
+        "wheel_lateral_mm": -0.0356,
+        "shock_lower_eye_y_mm": 22.3679,
+        "shock_lower_eye_z_mm": 60.1406,
+        "shock_length_mm": 54.9673
+      },
+      {
+        "arm_angle_deg": -2,
+        "wheel_center_y_mm": 31.0926,
+        "wheel_center_z_mm": 86.9842,
+        "wheel_travel_mm": -0.9074,
+        "wheel_lateral_mm": -0.0158,
+        "shock_lower_eye_y_mm": 22.5794,
+        "shock_lower_eye_z_mm": 60.0974,
+        "shock_length_mm": 54.7572
+      },
+      {
+        "arm_angle_deg": -1,
+        "wheel_center_y_mm": 31.5462,
+        "wheel_center_z_mm": 86.996,
+        "wheel_travel_mm": -0.4538,
+        "wheel_lateral_mm": -0.004,
+        "shock_lower_eye_y_mm": 22.7901,
+        "shock_lower_eye_z_mm": 60.0505,
+        "shock_length_mm": 54.547
+      },
+      {
+        "arm_angle_deg": 0,
+        "wheel_center_y_mm": 32.0,
+        "wheel_center_z_mm": 87.0,
+        "wheel_travel_mm": 0.0,
+        "wheel_lateral_mm": 0.0,
+        "shock_lower_eye_y_mm": 23.0,
+        "shock_lower_eye_z_mm": 60.0,
+        "shock_length_mm": 54.3369
+      },
+      {
+        "arm_angle_deg": 1,
+        "wheel_center_y_mm": 32.4538,
+        "wheel_center_z_mm": 86.996,
+        "wheel_travel_mm": 0.4538,
+        "wheel_lateral_mm": -0.004,
+        "shock_lower_eye_y_mm": 23.209,
+        "shock_lower_eye_z_mm": 59.9458,
+        "shock_length_mm": 54.1269
+      },
+      {
+        "arm_angle_deg": 2,
+        "wheel_center_y_mm": 32.9074,
+        "wheel_center_z_mm": 86.9842,
+        "wheel_travel_mm": 0.9074,
+        "wheel_lateral_mm": -0.0158,
+        "shock_lower_eye_y_mm": 23.417,
+        "shock_lower_eye_z_mm": 59.888,
+        "shock_length_mm": 53.9171
+      },
+      {
+        "arm_angle_deg": 3,
+        "wheel_center_y_mm": 33.3607,
+        "wheel_center_z_mm": 86.9644,
+        "wheel_travel_mm": 1.3607,
+        "wheel_lateral_mm": -0.0356,
+        "shock_lower_eye_y_mm": 23.6239,
+        "shock_lower_eye_z_mm": 59.8265,
+        "shock_length_mm": 53.7075
+      },
+      {
+        "arm_angle_deg": 4,
+        "wheel_center_y_mm": 33.8137,
+        "wheel_center_z_mm": 86.9367,
+        "wheel_travel_mm": 1.8137,
+        "wheel_lateral_mm": -0.0633,
+        "shock_lower_eye_y_mm": 23.8298,
+        "shock_lower_eye_z_mm": 59.7615,
+        "shock_length_mm": 53.4982
+      },
+      {
+        "arm_angle_deg": 5,
+        "wheel_center_y_mm": 34.266,
+        "wheel_center_z_mm": 86.9011,
+        "wheel_travel_mm": 2.266,
+        "wheel_lateral_mm": -0.0989,
+        "shock_lower_eye_y_mm": 24.0345,
+        "shock_lower_eye_z_mm": 59.6929,
+        "shock_length_mm": 53.2893
+      },
+      {
+        "arm_angle_deg": 6,
+        "wheel_center_y_mm": 34.7177,
+        "wheel_center_z_mm": 86.8576,
+        "wheel_travel_mm": 2.7177,
+        "wheel_lateral_mm": -0.1424,
+        "shock_lower_eye_y_mm": 24.2379,
+        "shock_lower_eye_z_mm": 59.6207,
+        "shock_length_mm": 53.0808
+      },
+      {
+        "arm_angle_deg": 7,
+        "wheel_center_y_mm": 35.1686,
+        "wheel_center_z_mm": 86.8062,
+        "wheel_travel_mm": 3.1686,
+        "wheel_lateral_mm": -0.1938,
+        "shock_lower_eye_y_mm": 24.4401,
+        "shock_lower_eye_z_mm": 59.5449,
+        "shock_length_mm": 52.8728
+      },
+      {
+        "arm_angle_deg": 8,
+        "wheel_center_y_mm": 35.6185,
+        "wheel_center_z_mm": 86.747,
+        "wheel_travel_mm": 3.6185,
+        "wheel_lateral_mm": -0.253,
+        "shock_lower_eye_y_mm": 24.6409,
+        "shock_lower_eye_z_mm": 59.4657,
+        "shock_length_mm": 52.6654
+      }
+    ],
+    "wheel_travel_minus8_to_plus8_mm": 7.237,
+    "shock_compression_at_plus8_mm": 1.6715,
+    "shock_extension_at_minus8_mm": 1.6785,
+    "camber_gain_deg": 0.0,
+    "kingpin_inclination_deg": 12.8043,
+    "caster_deg": 0.0
+  },
+  "steering": {
+    "servo_sweep_attempt_deg": [
+      -45,
+      45
+    ],
+    "servo_feasible_range_deg": [
+      -44,
+      44
+    ],
+    "tie_rod_rest_length_mm": 72.4465,
+    "pushrod_length_mm": 50.8988,
+    "rows": [
+      {
+        "servo_deg": -44,
+        "bellcrank_beta_deg": -14.42187,
+        "right": {
+          "kingpin_rotation_deg": 19.62669,
+          "steer_left_deg": 19.12096,
+          "camber_from_steer_deg": -0.71941,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.1372,
+            21.1022,
+            67.1698
+          ],
+          "T": [
+            92.3302,
+            15.7,
+            13.0052
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 21.31948,
+          "steer_left_deg": 20.76684,
+          "camber_from_steer_deg": 0.84737,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.0053,
+            23.4308,
+            -77.4155
+          ],
+          "T": [
+            100.3001,
+            15.7,
+            -17.9864
+          ]
+        }
+      },
+      {
+        "servo_deg": -42,
+        "bellcrank_beta_deg": -13.88877,
+        "right": {
+          "kingpin_rotation_deg": 18.92969,
+          "steer_left_deg": 18.44306,
+          "camber_from_steer_deg": -0.66968,
+          "tie_rod_length_error_mm": -0.0,
+          "S": [
+            140.2143,
+            21.1391,
+            67.332
+          ],
+          "T": [
+            92.4518,
+            15.7,
+            13.1318
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 20.50359,
+          "steer_left_deg": 19.97365,
+          "camber_from_steer_deg": 0.78443,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.0621,
+            23.3849,
+            -77.2137
+          ],
+          "T": [
+            100.133,
+            15.7,
+            -17.9326
+          ]
+        }
+      },
+      {
+        "servo_deg": -40,
+        "bellcrank_beta_deg": -13.34086,
+        "right": {
+          "kingpin_rotation_deg": 18.21122,
+          "steer_left_deg": 17.74417,
+          "camber_from_steer_deg": -0.62023,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.2915,
+            21.1773,
+            67.5002
+          ],
+          "T": [
+            92.578,
+            15.7,
+            13.2608
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 19.66697,
+          "steer_left_deg": 19.16013,
+          "camber_from_steer_deg": 0.72234,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.1172,
+            23.3377,
+            -77.006
+          ],
+          "T": [
+            99.9618,
+            15.7,
+            -17.8757
+          ]
+        }
+      },
+      {
+        "servo_deg": -38,
+        "bellcrank_beta_deg": -12.77856,
+        "right": {
+          "kingpin_rotation_deg": 17.47165,
+          "steer_left_deg": 17.02461,
+          "camber_from_steer_deg": -0.57125,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.3688,
+            21.2169,
+            67.6743
+          ],
+          "T": [
+            92.7087,
+            15.7,
+            13.3919
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 18.81048,
+          "steer_left_deg": 18.32711,
+          "camber_from_steer_deg": 0.66134,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.1705,
+            23.2892,
+            -76.7925
+          ],
+          "T": [
+            99.7866,
+            15.7,
+            -17.8156
+          ]
+        }
+      },
+      {
+        "servo_deg": -36,
+        "bellcrank_beta_deg": -12.20233,
+        "right": {
+          "kingpin_rotation_deg": 16.71135,
+          "steer_left_deg": 16.28476,
+          "camber_from_steer_deg": -0.52296,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.4459,
+            21.2578,
+            67.8542
+          ],
+          "T": [
+            92.8441,
+            15.7,
+            13.5249
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 17.93501,
+          "steer_left_deg": 17.47545,
+          "camber_from_steer_deg": 0.60171,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.2215,
+            23.2394,
+            -76.5735
+          ],
+          "T": [
+            99.6078,
+            15.7,
+            -17.7522
+          ]
+        }
+      },
+      {
+        "servo_deg": -34,
+        "bellcrank_beta_deg": -11.61259,
+        "right": {
+          "kingpin_rotation_deg": 15.9307,
+          "steer_left_deg": 15.52497,
+          "camber_from_steer_deg": -0.47555,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.5224,
+            21.3,
+            68.04
+          ],
+          "T": [
+            92.984,
+            15.7,
+            13.6596
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 17.04146,
+          "steer_left_deg": 16.606,
+          "camber_from_steer_deg": 0.54367,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.2701,
+            23.1885,
+            -76.3493
+          ],
+          "T": [
+            99.4254,
+            15.7,
+            -17.6854
+          ]
+        }
+      },
+      {
+        "servo_deg": -32,
+        "bellcrank_beta_deg": -11.00981,
+        "right": {
+          "kingpin_rotation_deg": 15.1301,
+          "steer_left_deg": 14.74563,
+          "camber_from_steer_deg": -0.42922,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.5983,
+            21.3436,
+            68.2316
+          ],
+          "T": [
+            93.1284,
+            15.7,
+            13.7957
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 16.13072,
+          "steer_left_deg": 15.71966,
+          "camber_from_steer_deg": 0.48749,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3158,
+            23.1364,
+            -76.12
+          ],
+          "T": [
+            99.2397,
+            15.7,
+            -17.6153
+          ]
+        }
+      },
+      {
+        "servo_deg": -30,
+        "bellcrank_beta_deg": -10.39444,
+        "right": {
+          "kingpin_rotation_deg": 14.30995,
+          "steer_left_deg": 13.94713,
+          "camber_from_steer_deg": -0.38419,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.6731,
+            21.3884,
+            68.4289
+          ],
+          "T": [
+            93.2773,
+            15.7,
+            13.9332
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 15.20372,
+          "steer_left_deg": 14.8173,
+          "camber_from_steer_deg": 0.43339,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3586,
+            23.0832,
+            -75.8859
+          ],
+          "T": [
+            99.0509,
+            15.7,
+            -17.5417
+          ]
+        }
+      },
+      {
+        "servo_deg": -28,
+        "bellcrank_beta_deg": -9.76695,
+        "right": {
+          "kingpin_rotation_deg": 13.47069,
+          "steer_left_deg": 13.12987,
+          "camber_from_steer_deg": -0.34065,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.7466,
+            21.4345,
+            68.6319
+          ],
+          "T": [
+            93.4307,
+            15.7,
+            14.0717
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 14.26138,
+          "steer_left_deg": 13.89983,
+          "camber_from_steer_deg": 0.3816,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3981,
+            23.0289,
+            -75.6473
+          ],
+          "T": [
+            98.8592,
+            15.7,
+            -17.4645
+          ]
+        }
+      },
+      {
+        "servo_deg": -26,
+        "bellcrank_beta_deg": -9.12784,
+        "right": {
+          "kingpin_rotation_deg": 12.61274,
+          "steer_left_deg": 12.29429,
+          "camber_from_steer_deg": -0.29881,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.8186,
+            21.4819,
+            68.8405
+          ],
+          "T": [
+            93.5884,
+            15.7,
+            14.211
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 13.30464,
+          "steer_left_deg": 12.96817,
+          "camber_from_steer_deg": 0.33234,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.434,
+            22.9737,
+            -75.4044
+          ],
+          "T": [
+            98.6648,
+            15.7,
+            -17.3838
+          ]
+        }
+      },
+      {
+        "servo_deg": -24,
+        "bellcrank_beta_deg": -8.47757,
+        "right": {
+          "kingpin_rotation_deg": 11.73655,
+          "steer_left_deg": 11.44082,
+          "camber_from_steer_deg": -0.25887,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.8889,
+            21.5306,
+            69.0545
+          ],
+          "T": [
+            93.7505,
+            15.7,
+            14.351
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 12.33446,
+          "steer_left_deg": 12.02325,
+          "camber_from_steer_deg": 0.28582,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.4662,
+            22.9176,
+            -75.1575
+          ],
+          "T": [
+            98.468,
+            15.7,
+            -17.2994
+          ]
+        }
+      },
+      {
+        "servo_deg": -22,
+        "bellcrank_beta_deg": -7.81666,
+        "right": {
+          "kingpin_rotation_deg": 10.84262,
+          "steer_left_deg": 10.56993,
+          "camber_from_steer_deg": -0.22105,
+          "tie_rod_length_error_mm": -0.0,
+          "S": [
+            140.9571,
+            21.5804,
+            69.274
+          ],
+          "T": [
+            93.9169,
+            15.7,
+            14.4913
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 11.35178,
+          "steer_left_deg": 11.06599,
+          "camber_from_steer_deg": 0.24223,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.4945,
+            22.8607,
+            -74.907
+          ],
+          "T": [
+            98.269,
+            15.7,
+            -17.2114
+          ]
+        }
+      },
+      {
+        "servo_deg": -20,
+        "bellcrank_beta_deg": -7.14562,
+        "right": {
+          "kingpin_rotation_deg": 9.93142,
+          "steer_left_deg": 9.68209,
+          "camber_from_steer_deg": -0.18555,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.023,
+            21.6315,
+            69.4987
+          ],
+          "T": [
+            94.0874,
+            15.7,
+            14.6318
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 10.35758,
+          "steer_left_deg": 10.09734,
+          "camber_from_steer_deg": 0.20177,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5186,
+            22.803,
+            -74.653
+          ],
+          "T": [
+            98.0679,
+            15.7,
+            -17.1196
+          ]
+        }
+      },
+      {
+        "servo_deg": -18,
+        "bellcrank_beta_deg": -6.46496,
+        "right": {
+          "kingpin_rotation_deg": 9.00348,
+          "steer_left_deg": 8.77782,
+          "camber_from_steer_deg": -0.15256,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.0863,
+            21.6838,
+            69.7285
+          ],
+          "T": [
+            94.2621,
+            15.7,
+            14.7723
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 9.35281,
+          "steer_left_deg": 9.11826,
+          "camber_from_steer_deg": 0.1646,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5383,
+            22.7446,
+            -74.396
+          ],
+          "T": [
+            97.8651,
+            15.7,
+            -17.0242
+          ]
+        }
+      },
+      {
+        "servo_deg": -16,
+        "bellcrank_beta_deg": -5.77521,
+        "right": {
+          "kingpin_rotation_deg": 8.05934,
+          "steer_left_deg": 7.85766,
+          "camber_from_steer_deg": -0.12229,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.1468,
+            21.7371,
+            69.9634
+          ],
+          "T": [
+            94.4407,
+            15.7,
+            14.9125
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 8.33847,
+          "steer_left_deg": 8.12971,
+          "camber_from_steer_deg": 0.1309,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5536,
+            22.6855,
+            -74.1363
+          ],
+          "T": [
+            97.6608,
+            15.7,
+            -16.925
+          ]
+        }
+      },
+      {
+        "servo_deg": -14,
+        "bellcrank_beta_deg": -5.07694,
+        "right": {
+          "kingpin_rotation_deg": 7.09957,
+          "steer_left_deg": 6.92216,
+          "camber_from_steer_deg": -0.09494,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.2042,
+            21.7916,
+            70.2031
+          ],
+          "T": [
+            94.6233,
+            15.7,
+            15.0523
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 7.31553,
+          "steer_left_deg": 7.13267,
+          "camber_from_steer_deg": 0.10079,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5642,
+            22.6259,
+            -73.8741
+          ],
+          "T": [
+            97.4551,
+            15.7,
+            -16.8222
+          ]
+        }
+      },
+      {
+        "servo_deg": -12,
+        "bellcrank_beta_deg": -4.3707,
+        "right": {
+          "kingpin_rotation_deg": 6.12479,
+          "steer_left_deg": 5.97193,
+          "camber_from_steer_deg": -0.07068,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.2583,
+            21.8472,
+            70.4475
+          ],
+          "T": [
+            94.8097,
+            15.7,
+            15.1914
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 6.28501,
+          "steer_left_deg": 6.12812,
+          "camber_from_steer_deg": 0.07442,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.57,
+            22.5659,
+            -73.6099
+          ],
+          "T": [
+            97.2484,
+            15.7,
+            -16.7156
+          ]
+        }
+      },
+      {
+        "servo_deg": -10,
+        "bellcrank_beta_deg": -3.65707,
+        "right": {
+          "kingpin_rotation_deg": 5.13564,
+          "steer_left_deg": 5.0076,
+          "camber_from_steer_deg": -0.04971,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3089,
+            21.9037,
+            70.6964
+          ],
+          "T": [
+            94.9998,
+            15.7,
+            15.3296
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 5.24791,
+          "steer_left_deg": 5.11706,
+          "camber_from_steer_deg": 0.0519,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5709,
+            22.5054,
+            -73.3438
+          ],
+          "T": [
+            97.0409,
+            15.7,
+            -16.6053
+          ]
+        }
+      },
+      {
+        "servo_deg": -8,
+        "bellcrank_beta_deg": -2.93666,
+        "right": {
+          "kingpin_rotation_deg": 4.1328,
+          "steer_left_deg": 4.02986,
+          "camber_from_steer_deg": -0.0322,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3556,
+            21.9613,
+            70.9496
+          ],
+          "T": [
+            95.1934,
+            15.7,
+            15.4667
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 4.20524,
+          "steer_left_deg": 4.10049,
+          "camber_from_steer_deg": 0.03334,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5669,
+            22.4446,
+            -73.0764
+          ],
+          "T": [
+            96.8328,
+            15.7,
+            -16.4913
+          ]
+        }
+      },
+      {
+        "servo_deg": -6,
+        "bellcrank_beta_deg": -2.21008,
+        "right": {
+          "kingpin_rotation_deg": 3.11701,
+          "steer_left_deg": 3.03942,
+          "camber_from_steer_deg": -0.01832,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3983,
+            22.0197,
+            71.2068
+          ],
+          "T": [
+            95.3904,
+            15.7,
+            15.6025
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 3.15806,
+          "steer_left_deg": 3.07945,
+          "camber_from_steer_deg": 0.0188,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5578,
+            22.3836,
+            -72.808
+          ],
+          "T": [
+            96.6245,
+            15.7,
+            -16.3737
+          ]
+        }
+      },
+      {
+        "servo_deg": -4,
+        "bellcrank_beta_deg": -1.47799,
+        "right": {
+          "kingpin_rotation_deg": 2.08904,
+          "steer_left_deg": 2.03707,
+          "camber_from_steer_deg": -0.00823,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.4367,
+            22.079,
+            71.4678
+          ],
+          "T": [
+            95.5906,
+            15.7,
+            15.7367
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 2.10741,
+          "steer_left_deg": 2.05498,
+          "camber_from_steer_deg": 0.00837,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5436,
+            22.3225,
+            -72.5388
+          ],
+          "T": [
+            96.416,
+            15.7,
+            -16.2526
+          ]
+        }
+      },
+      {
+        "servo_deg": -2,
+        "bellcrank_beta_deg": -0.74106,
+        "right": {
+          "kingpin_rotation_deg": 1.04973,
+          "steer_left_deg": 1.02363,
+          "camber_from_steer_deg": -0.00208,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.4707,
+            22.1392,
+            71.7323
+          ],
+          "T": [
+            95.7939,
+            15.7,
+            15.8693
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 1.05435,
+          "steer_left_deg": 1.02813,
+          "camber_from_steer_deg": 0.0021,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5244,
+            22.2612,
+            -72.2694
+          ],
+          "T": [
+            96.2078,
+            15.7,
+            -16.128
+          ]
+        }
+      },
+      {
+        "servo_deg": 0,
+        "bellcrank_beta_deg": -0.0,
+        "right": {
+          "kingpin_rotation_deg": 0.0,
+          "steer_left_deg": 0.0,
+          "camber_from_steer_deg": 0.0,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5,
+            22.2,
+            72.0
+          ],
+          "T": [
+            96.0,
+            15.7,
+            16.0
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 0.0,
+          "steer_left_deg": -0.0,
+          "camber_from_steer_deg": -0.0,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5,
+            22.2,
+            -72.0
+          ],
+          "T": [
+            96.0,
+            15.7,
+            -16.0
+          ]
+        }
+      },
+      {
+        "servo_deg": 2,
+        "bellcrank_beta_deg": 0.74446,
+        "right": {
+          "kingpin_rotation_deg": -1.05919,
+          "steer_left_deg": -1.03285,
+          "camber_from_steer_deg": -0.00212,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5245,
+            22.2615,
+            72.2706
+          ],
+          "T": [
+            96.2087,
+            15.7,
+            16.1286
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -1.05453,
+          "steer_left_deg": -1.02831,
+          "camber_from_steer_deg": 0.0021,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.4705,
+            22.1389,
+            -71.731
+          ],
+          "T": [
+            95.793,
+            15.7,
+            -15.8687
+          ]
+        }
+      },
+      {
+        "servo_deg": 4,
+        "bellcrank_beta_deg": 1.49153,
+        "right": {
+          "kingpin_rotation_deg": -2.12679,
+          "steer_left_deg": -2.07388,
+          "camber_from_steer_deg": -0.00853,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5439,
+            22.3236,
+            72.5438
+          ],
+          "T": [
+            96.4199,
+            15.7,
+            16.2549
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -2.10809,
+          "steer_left_deg": -2.05564,
+          "camber_from_steer_deg": 0.00838,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.436,
+            22.0779,
+            -71.4629
+          ],
+          "T": [
+            95.5869,
+            15.7,
+            -15.7343
+          ]
+        }
+      },
+      {
+        "servo_deg": 6,
+        "bellcrank_beta_deg": 2.24039,
+        "right": {
+          "kingpin_rotation_deg": -3.20166,
+          "steer_left_deg": -3.12196,
+          "camber_from_steer_deg": -0.01933,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5583,
+            22.3862,
+            72.8192
+          ],
+          "T": [
+            96.6331,
+            15.7,
+            16.3787
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -3.15947,
+          "steer_left_deg": -3.08083,
+          "camber_from_steer_deg": 0.01882,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3966,
+            22.0173,
+            -71.196
+          ],
+          "T": [
+            95.3822,
+            15.7,
+            -15.5968
+          ]
+        }
+      },
+      {
+        "servo_deg": 8,
+        "bellcrank_beta_deg": 2.99018,
+        "right": {
+          "kingpin_rotation_deg": -4.28256,
+          "steer_left_deg": -4.17587,
+          "camber_from_steer_deg": -0.03457,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5673,
+            22.4491,
+            73.0963
+          ],
+          "T": [
+            96.8483,
+            15.7,
+            16.4999
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -4.20745,
+          "steer_left_deg": -4.10264,
+          "camber_from_steer_deg": 0.03337,
+          "tie_rod_length_error_mm": -0.0,
+          "S": [
+            141.3523,
+            21.957,
+            -70.9307
+          ],
+          "T": [
+            95.179,
+            15.7,
+            -15.4566
+          ]
+        }
+      },
+      {
+        "servo_deg": 10,
+        "bellcrank_beta_deg": 3.73995,
+        "right": {
+          "kingpin_rotation_deg": -5.36814,
+          "steer_left_deg": -5.23427,
+          "camber_from_steer_deg": -0.05431,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5711,
+            22.5124,
+            73.3747
+          ],
+          "T": [
+            97.0649,
+            15.7,
+            16.6182
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -5.25073,
+          "steer_left_deg": -5.11981,
+          "camber_from_steer_deg": 0.05196,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3032,
+            21.8971,
+            -70.6674
+          ],
+          "T": [
+            94.9776,
+            15.7,
+            -15.3136
+          ]
+        }
+      },
+      {
+        "servo_deg": 12,
+        "bellcrank_beta_deg": 4.48872,
+        "right": {
+          "kingpin_rotation_deg": -6.45694,
+          "steer_left_deg": -6.29572,
+          "camber_from_steer_deg": -0.07854,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5693,
+            22.5759,
+            73.6539
+          ],
+          "T": [
+            97.2829,
+            15.7,
+            16.7336
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -6.28798,
+          "steer_left_deg": -6.13101,
+          "camber_from_steer_deg": 0.07449,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.2496,
+            21.8379,
+            -70.4065
+          ],
+          "T": [
+            94.7785,
+            15.7,
+            -15.1683
+          ]
+        }
+      },
+      {
+        "servo_deg": 14,
+        "bellcrank_beta_deg": 5.23543,
+        "right": {
+          "kingpin_rotation_deg": -7.54736,
+          "steer_left_deg": -7.35864,
+          "camber_from_steer_deg": -0.10727,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5622,
+            22.6394,
+            73.9335
+          ],
+          "T": [
+            97.5017,
+            15.7,
+            16.8457
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -7.31776,
+          "steer_left_deg": -7.13484,
+          "camber_from_steer_deg": 0.10085,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.1915,
+            21.7792,
+            -70.1485
+          ],
+          "T": [
+            94.5817,
+            15.7,
+            -15.0208
+          ]
+        }
+      },
+      {
+        "servo_deg": 16,
+        "bellcrank_beta_deg": 5.97893,
+        "right": {
+          "kingpin_rotation_deg": -8.63765,
+          "steer_left_deg": -8.4213,
+          "camber_from_steer_deg": -0.14044,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5495,
+            22.7029,
+            74.2129
+          ],
+          "T": [
+            97.721,
+            15.7,
+            16.9546
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -8.33859,
+          "steer_left_deg": -8.12983,
+          "camber_from_steer_deg": 0.1309,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.1293,
+            21.7213,
+            -69.8938
+          ],
+          "T": [
+            94.3878,
+            15.7,
+            -14.8713
+          ]
+        }
+      },
+      {
+        "servo_deg": 18,
+        "bellcrank_beta_deg": 6.718,
+        "right": {
+          "kingpin_rotation_deg": -9.7259,
+          "steer_left_deg": -9.48183,
+          "camber_from_steer_deg": -0.17797,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5315,
+            22.7663,
+            74.4915
+          ],
+          "T": [
+            97.9404,
+            15.7,
+            17.06
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -9.34888,
+          "steer_left_deg": -9.11443,
+          "camber_from_steer_deg": 0.16447,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.0632,
+            21.6643,
+            -69.6429
+          ],
+          "T": [
+            94.1969,
+            15.7,
+            -14.7203
+          ]
+        }
+      },
+      {
+        "servo_deg": 20,
+        "bellcrank_beta_deg": 7.45131,
+        "right": {
+          "kingpin_rotation_deg": -10.81003,
+          "steer_left_deg": -10.53818,
+          "camber_from_steer_deg": -0.21973,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5082,
+            22.8292,
+            74.7687
+          ],
+          "T": [
+            98.1594,
+            15.7,
+            17.1617
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -10.34695,
+          "steer_left_deg": -10.08699,
+          "camber_from_steer_deg": 0.20136,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.9934,
+            21.6082,
+            -69.3961
+          ],
+          "T": [
+            94.0095,
+            15.7,
+            -14.5681
+          ]
+        }
+      },
+      {
+        "servo_deg": 22,
+        "bellcrank_beta_deg": 8.17741,
+        "right": {
+          "kingpin_rotation_deg": -11.88774,
+          "steer_left_deg": -11.5881,
+          "camber_from_steer_deg": -0.26556,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.4796,
+            22.8917,
+            75.0437
+          ],
+          "T": [
+            98.3775,
+            15.7,
+            17.2597
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -11.33099,
+          "steer_left_deg": -11.04573,
+          "camber_from_steer_deg": 0.24135,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.9202,
+            21.5532,
+            -69.1539
+          ],
+          "T": [
+            93.8259,
+            15.7,
+            -14.4149
+          ]
+        }
+      },
+      {
+        "servo_deg": 24,
+        "bellcrank_beta_deg": 8.89477,
+        "right": {
+          "kingpin_rotation_deg": -12.95653,
+          "steer_left_deg": -12.62914,
+          "camber_from_steer_deg": -0.31525,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.4461,
+            22.9536,
+            75.3159
+          ],
+          "T": [
+            98.5942,
+            15.7,
+            17.3538
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -12.29907,
+          "steer_left_deg": -11.98877,
+          "camber_from_steer_deg": 0.28418,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.8442,
+            21.4993,
+            -68.917
+          ],
+          "T": [
+            93.6463,
+            15.7,
+            -14.2614
+          ]
+        }
+      },
+      {
+        "servo_deg": 26,
+        "bellcrank_beta_deg": 9.60168,
+        "right": {
+          "kingpin_rotation_deg": -14.01366,
+          "steer_left_deg": -13.65862,
+          "camber_from_steer_deg": -0.36852,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.4078,
+            23.0146,
+            75.5844
+          ],
+          "T": [
+            98.8088,
+            15.7,
+            17.4438
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -13.24912,
+          "steer_left_deg": -12.9141,
+          "camber_from_steer_deg": 0.32958,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.7655,
+            21.4467,
+            -68.6857
+          ],
+          "T": [
+            93.4713,
+            15.7,
+            -14.1079
+          ]
+        }
+      },
+      {
+        "servo_deg": 28,
+        "bellcrank_beta_deg": 10.29631,
+        "right": {
+          "kingpin_rotation_deg": -15.05616,
+          "steer_left_deg": -14.67365,
+          "camber_from_steer_deg": -0.42506,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.365,
+            23.0747,
+            75.8486
+          ],
+          "T": [
+            99.0209,
+            15.7,
+            17.5297
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -14.17891,
+          "steer_left_deg": -13.81953,
+          "camber_from_steer_deg": 0.37722,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.6847,
+            21.3956,
+            -68.4606
+          ],
+          "T": [
+            93.3012,
+            15.7,
+            -13.955
+          ]
+        }
+      },
+      {
+        "servo_deg": 30,
+        "bellcrank_beta_deg": 10.9767,
+        "right": {
+          "kingpin_rotation_deg": -16.08077,
+          "steer_left_deg": -15.67104,
+          "camber_from_steer_deg": -0.48449,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3182,
+            23.1335,
+            76.1074
+          ],
+          "T": [
+            99.2295,
+            15.7,
+            17.6114
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -15.08604,
+          "steer_left_deg": -14.70274,
+          "camber_from_steer_deg": 0.42674,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.6023,
+            21.346,
+            -68.2422
+          ],
+          "T": [
+            93.1364,
+            15.7,
+            -13.8032
+          ]
+        }
+      },
+      {
+        "servo_deg": 32,
+        "bellcrank_beta_deg": 11.64069,
+        "right": {
+          "kingpin_rotation_deg": -17.08398,
+          "steer_left_deg": -16.64738,
+          "camber_from_steer_deg": -0.54637,
+          "tie_rod_length_error_mm": -0.0,
+          "S": [
+            141.2678,
+            23.1909,
+            76.36
+          ],
+          "T": [
+            99.4341,
+            15.7,
+            17.6887
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -15.96795,
+          "steer_left_deg": -15.56123,
+          "camber_from_steer_deg": 0.47776,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.5188,
+            21.298,
+            -68.0312
+          ],
+          "T": [
+            92.9773,
+            15.7,
+            -13.6532
+          ]
+        }
+      },
+      {
+        "servo_deg": 34,
+        "bellcrank_beta_deg": 12.28598,
+        "right": {
+          "kingpin_rotation_deg": -18.06197,
+          "steer_left_deg": -17.59896,
+          "camber_from_steer_deg": -0.61018,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.2143,
+            23.2467,
+            76.6053
+          ],
+          "T": [
+            99.6337,
+            15.7,
+            17.7615
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -16.82188,
+          "steer_left_deg": -16.39232,
+          "camber_from_steer_deg": 0.52985,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.4348,
+            21.2518,
+            -67.828
+          ],
+          "T": [
+            92.8244,
+            15.7,
+            -13.5056
+          ]
+        }
+      },
+      {
+        "servo_deg": 36,
+        "bellcrank_beta_deg": 12.91012,
+        "right": {
+          "kingpin_rotation_deg": -19.01068,
+          "steer_left_deg": -18.52184,
+          "camber_from_steer_deg": -0.67537,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.1583,
+            23.3006,
+            76.8425
+          ],
+          "T": [
+            99.8275,
+            15.7,
+            17.8298
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -17.64489,
+          "steer_left_deg": -17.19317,
+          "camber_from_steer_deg": 0.58255,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.3509,
+            21.2076,
+            -67.6334
+          ],
+          "T": [
+            92.678,
+            15.7,
+            -13.3613
+          ]
+        }
+      },
+      {
+        "servo_deg": 38,
+        "bellcrank_beta_deg": 13.51049,
+        "right": {
+          "kingpin_rotation_deg": -19.92577,
+          "steer_left_deg": -19.4118,
+          "camber_from_steer_deg": -0.74128,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.1005,
+            23.3523,
+            77.0703
+          ],
+          "T": [
+            100.0147,
+            15.7,
+            17.8935
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -18.43388,
+          "steer_left_deg": -17.96078,
+          "camber_from_steer_deg": 0.63535,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.2678,
+            21.1655,
+            -67.448
+          ],
+          "T": [
+            92.5388,
+            15.7,
+            -13.221
+          ]
+        }
+      },
+      {
+        "servo_deg": 40,
+        "bellcrank_beta_deg": 14.08433,
+        "right": {
+          "kingpin_rotation_deg": -20.80267,
+          "steer_left_deg": -20.26443,
+          "camber_from_steer_deg": -0.80723,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.0416,
+            23.4018,
+            77.2878
+          ],
+          "T": [
+            100.1942,
+            15.7,
+            17.9525
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -19.18561,
+          "steer_left_deg": -18.69198,
+          "camber_from_steer_deg": 0.68774,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.1862,
+            21.1255,
+            -67.2724
+          ],
+          "T": [
+            92.407,
+            15.7,
+            -13.0855
+          ]
+        }
+      },
+      {
+        "servo_deg": 42,
+        "bellcrank_beta_deg": 14.62879,
+        "right": {
+          "kingpin_rotation_deg": -21.63665,
+          "steer_left_deg": -21.07514,
+          "camber_from_steer_deg": -0.87247,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.9824,
+            23.4486,
+            77.4938
+          ],
+          "T": [
+            100.3651,
+            15.7,
+            18.0069
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -19.89669,
+          "steer_left_deg": -19.38353,
+          "camber_from_steer_deg": 0.73914,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.1068,
+            21.088,
+            -67.1072
+          ],
+          "T": [
+            92.2833,
+            15.7,
+            -12.9558
+          ]
+        }
+      },
+      {
+        "servo_deg": 44,
+        "bellcrank_beta_deg": 15.14096,
+        "right": {
+          "kingpin_rotation_deg": -22.42286,
+          "steer_left_deg": -21.83924,
+          "camber_from_steer_deg": -0.93621,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.9238,
+            23.4925,
+            77.6871
+          ],
+          "T": [
+            100.5263,
+            15.7,
+            18.0565
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -20.56371,
+          "steer_left_deg": -20.0321,
+          "camber_from_steer_deg": 0.78899,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.0305,
+            21.053,
+            -66.9532
+          ],
+          "T": [
+            92.168,
+            15.7,
+            -12.8326
+          ]
+        }
+      }
+    ],
+    "max_kingpin_rotation_modelled_deg": 22.423,
+    "max_wheel_steer_modelled_deg": 21.839,
+    "servo_geometrically_feasible_deg": [
+      -44,
+      44
+    ],
+    "servo_recommended_initial_epa_deg": [
+      -30,
+      30
+    ],
+    "table": [
+      {
+        "servo_deg": -40,
+        "bellcrank_beta_deg": -13.34086,
+        "right": {
+          "kingpin_rotation_deg": 18.21122,
+          "steer_left_deg": 17.74417,
+          "camber_from_steer_deg": -0.62023,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.2915,
+            21.1773,
+            67.5002
+          ],
+          "T": [
+            92.578,
+            15.7,
+            13.2608
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 19.66697,
+          "steer_left_deg": 19.16013,
+          "camber_from_steer_deg": 0.72234,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.1172,
+            23.3377,
+            -77.006
+          ],
+          "T": [
+            99.9618,
+            15.7,
+            -17.8757
+          ]
+        }
+      },
+      {
+        "servo_deg": -30,
+        "bellcrank_beta_deg": -10.39444,
+        "right": {
+          "kingpin_rotation_deg": 14.30995,
+          "steer_left_deg": 13.94713,
+          "camber_from_steer_deg": -0.38419,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.6731,
+            21.3884,
+            68.4289
+          ],
+          "T": [
+            93.2773,
+            15.7,
+            13.9332
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 15.20372,
+          "steer_left_deg": 14.8173,
+          "camber_from_steer_deg": 0.43339,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3586,
+            23.0832,
+            -75.8859
+          ],
+          "T": [
+            99.0509,
+            15.7,
+            -17.5417
+          ]
+        }
+      },
+      {
+        "servo_deg": -20,
+        "bellcrank_beta_deg": -7.14562,
+        "right": {
+          "kingpin_rotation_deg": 9.93142,
+          "steer_left_deg": 9.68209,
+          "camber_from_steer_deg": -0.18555,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.023,
+            21.6315,
+            69.4987
+          ],
+          "T": [
+            94.0874,
+            15.7,
+            14.6318
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 10.35758,
+          "steer_left_deg": 10.09734,
+          "camber_from_steer_deg": 0.20177,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5186,
+            22.803,
+            -74.653
+          ],
+          "T": [
+            98.0679,
+            15.7,
+            -17.1196
+          ]
+        }
+      },
+      {
+        "servo_deg": -10,
+        "bellcrank_beta_deg": -3.65707,
+        "right": {
+          "kingpin_rotation_deg": 5.13564,
+          "steer_left_deg": 5.0076,
+          "camber_from_steer_deg": -0.04971,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3089,
+            21.9037,
+            70.6964
+          ],
+          "T": [
+            94.9998,
+            15.7,
+            15.3296
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 5.24791,
+          "steer_left_deg": 5.11706,
+          "camber_from_steer_deg": 0.0519,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5709,
+            22.5054,
+            -73.3438
+          ],
+          "T": [
+            97.0409,
+            15.7,
+            -16.6053
+          ]
+        }
+      },
+      {
+        "servo_deg": 0,
+        "bellcrank_beta_deg": -0.0,
+        "right": {
+          "kingpin_rotation_deg": 0.0,
+          "steer_left_deg": 0.0,
+          "camber_from_steer_deg": 0.0,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5,
+            22.2,
+            72.0
+          ],
+          "T": [
+            96.0,
+            15.7,
+            16.0
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": 0.0,
+          "steer_left_deg": -0.0,
+          "camber_from_steer_deg": -0.0,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5,
+            22.2,
+            -72.0
+          ],
+          "T": [
+            96.0,
+            15.7,
+            -16.0
+          ]
+        }
+      },
+      {
+        "servo_deg": 10,
+        "bellcrank_beta_deg": 3.73995,
+        "right": {
+          "kingpin_rotation_deg": -5.36814,
+          "steer_left_deg": -5.23427,
+          "camber_from_steer_deg": -0.05431,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5711,
+            22.5124,
+            73.3747
+          ],
+          "T": [
+            97.0649,
+            15.7,
+            16.6182
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -5.25073,
+          "steer_left_deg": -5.11981,
+          "camber_from_steer_deg": 0.05196,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3032,
+            21.8971,
+            -70.6674
+          ],
+          "T": [
+            94.9776,
+            15.7,
+            -15.3136
+          ]
+        }
+      },
+      {
+        "servo_deg": 20,
+        "bellcrank_beta_deg": 7.45131,
+        "right": {
+          "kingpin_rotation_deg": -10.81003,
+          "steer_left_deg": -10.53818,
+          "camber_from_steer_deg": -0.21973,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.5082,
+            22.8292,
+            74.7687
+          ],
+          "T": [
+            98.1594,
+            15.7,
+            17.1617
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -10.34695,
+          "steer_left_deg": -10.08699,
+          "camber_from_steer_deg": 0.20136,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.9934,
+            21.6082,
+            -69.3961
+          ],
+          "T": [
+            94.0095,
+            15.7,
+            -14.5681
+          ]
+        }
+      },
+      {
+        "servo_deg": 30,
+        "bellcrank_beta_deg": 10.9767,
+        "right": {
+          "kingpin_rotation_deg": -16.08077,
+          "steer_left_deg": -15.67104,
+          "camber_from_steer_deg": -0.48449,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.3182,
+            23.1335,
+            76.1074
+          ],
+          "T": [
+            99.2295,
+            15.7,
+            17.6114
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -15.08604,
+          "steer_left_deg": -14.70274,
+          "camber_from_steer_deg": 0.42674,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.6023,
+            21.346,
+            -68.2422
+          ],
+          "T": [
+            93.1364,
+            15.7,
+            -13.8032
+          ]
+        }
+      },
+      {
+        "servo_deg": 40,
+        "bellcrank_beta_deg": 14.08433,
+        "right": {
+          "kingpin_rotation_deg": -20.80267,
+          "steer_left_deg": -20.26443,
+          "camber_from_steer_deg": -0.80723,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            141.0416,
+            23.4018,
+            77.2878
+          ],
+          "T": [
+            100.1942,
+            15.7,
+            17.9525
+          ]
+        },
+        "left": {
+          "kingpin_rotation_deg": -19.18561,
+          "steer_left_deg": -18.69198,
+          "camber_from_steer_deg": 0.68774,
+          "tie_rod_length_error_mm": 0.0,
+          "S": [
+            140.1862,
+            21.1255,
+            -67.2724
+          ],
+          "T": [
+            92.407,
+            15.7,
+            -13.0855
+          ]
+        }
+      }
+    ]
+  },
+  "ball_joint": {
+    "socket_sphere_diameter_mm": 7.1,
+    "ball_diameter_mm": 6.8,
+    "radial_clearance_sphere_mm": 0.15,
+    "mouth_diameter_mm": 6.4,
+    "snap_retention_diametral_interference_mm": 0.4,
+    "neck_diameter_mm": 3.4,
+    "mouth_face_distance_from_ball_center_mm": 3.0,
+    "approx_articulation_limit_deg": 24.04
+  },
+  "fits": [
+    {
+      "joint": "Front/rear arm inner pivot (4 arms, 8 arms eyes)",
+      "pin_or_screw": "M3/Ø3.0 mm screw shank",
+      "hole": "Ø3.40 mm printed (r1.70)",
+      "radial_clearance_mm": 0.2,
+      "axial_gap_mm": 2.5,
+      "note": "M3 screw head/nut clamp only the two fixed subframe posts; arms float in 2.5 mm gaps."
+    },
+    {
+      "joint": "Rear outer hinge (2 sides ×2 joints)",
+      "pin_or_screw": "Ø3.0 plain steel hinge pin",
+      "hole": "Ø3.40 mm printed (r1.70)",
+      "radial_clearance_mm": 0.2,
+      "axial_gap_mm": 0.2,
+      "note": "Rear arm boss x=ax-9..+1; upright lug starts ax+1.2. Pin retained by collars, not clamping the hinge."
+    },
+    {
+      "joint": "Front ball joint (4 sockets)",
+      "pin_or_screw": "printed Ø6.80 ball",
+      "hole": "Ø7.10 socket / Ø6.40 throat",
+      "radial_clearance_mm": 0.15,
+      "snap_interference_mm": 0.4,
+      "note": "Ball snaps through smaller throat; a compliant printed material and light smoothing are required. Ball rotation tilts the neck in the throat."
+    },
+    {
+      "joint": "Bellcrank pivot",
+      "pin_or_screw": "Ø3.0 steel pin, r1.50",
+      "hole": "Ø3.40 mm printed; subframe post r1.65",
+      "radial_clearance_mm": 0.2,
+      "axial_gap_mm": 0.5,
+      "note": "Pin retained in fixed post with threadlocker/retaining compound; bellcrank rotates on pin; top collar retained separately, not tightened onto hub."
+    },
+    {
+      "joint": "Steering ball studs (6: bellcrank T_R/T_L/P, servo horn, two forward steering arms)",
+      "pin_or_screw": "M3 threaded ball stud, Ø5.0 mm ball",
+      "hole": "Ø3.30 mm printed arms and linkages",
+      "radial_clearance_mm": 0.15,
+      "note": "Ball centres: bellcrank (Y15.7,Z±16 and X92,Y15.7,Z-26), horn (45,16.9,-45.5), arms (axle+13,22.2,±72). Purchased cups require trial fit; arm/horn studs enter from below their plates, bellcrank studs from below."
+    },
+    {
+      "joint": "Wheel bearings (8 bearings, 2 per wheel)",
+      "pin_or_screw": "10×4×4 mm flanged/standard bearings",
+      "hole": "hub bore Ø10.0 mm nominal press fit; axle Ø4.0 mm",
+      "note": "Hub bore printed at r5.0 nominal; trial-fit/ream/retaining compound according to printer calibration. Axle stub r2.0."
+    },
+    {
+      "joint": "Wheel drive hex",
+      "pin_or_screw": "purchased 12 mm hex adapter (AF12.0)",
+      "hole": "printed rim pocket 12.2 mm across flats",
+      "radial_clearance_mm": 0.1,
+      "note": "0.2 mm diametral running clearance; 0.5 mm thick spokes overlap hex region."
+    },
+    {
+      "joint": "Differential output bearings",
+      "pin_or_screw": "purchased bearings, 15 mm nominal OD",
+      "hole": "hanger bore r7.55 mm",
+      "radial_clearance_mm": 0.05,
+      "note": "Loose 0.10 mm diametral fit; use retaining compound or a thin shim; verify purchased bearing actual OD and width before pressing."
+    },
+    {
+      "joint": "Front/rear upright hub and printed rim",
+      "pin_or_screw": "printed upright hub r9.0, wheel cavity",
+      "hole": "rim inner radius r23.0 / r26.0",
+      "note": "Wheel center at Z87; rim inner wall at Z74, upright max radial r9.0 at Z69..77; designed clearance radial >14 mm. Visual/reference check only; verify actual print."
+    },
+    {
+      "joint": "Shock spring on damper",
+      "pin_or_screw": "coil spring r_coil 5.8, wire Ø0.75 (OD 13.1)",
+      "hole": "damper tube r4.2, seat r6.9",
+      "radial_clearance_mm": 2.35,
+      "note": "Reference spring/damper envelope; actual purchased shock dimensions must be checked before printing seats."
+    }
+  ],
+  "drivetrain": {
+    "wheelbase_mm": 256.0,
+    "track_center_mm": 174.0,
+    "overall_width_mm": 200.0,
+    "pinion_teeth": 20,
+    "spur_teeth": 50,
+    "module_mm": 0.8,
+    "pitch_radius_pinion_mm": 8.0,
+    "pitch_radius_spur_mm": 20.0,
+    "center_distance_mm": 28.0,
+    "primary_reduction": 2.5,
+    "drive": "4WD via central shaft and front/rear differentials; motor transverse at (Y32,Z+28).",
+    "camber_gain_note": "Parallelogram arms intentionally give zero camber gain in bump; the wheel translates with the upright and keeps its rest orientation."
+  },
+  "mesh_validation": {
+    "unique_parts": 18,
+    "printed_copies": 24,
+    "all_watertight": true,
+    "all_single_component": true,
+    "total_solid_volume_mm3": 396597.365,
+    "total_solid_volume_cm3": 396.597,
+    "plate_count": 4
+  },
+  "trace": {
+    "script": "_build/gt10_validation.py",
+    "runtime_s": 0.039
+  }
+}

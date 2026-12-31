@@ -1,0 +1,1004 @@
+{
+  "schema": "gt10-r-print-mesh-validation/1",
+  "generated_utc": "2026-12-31",
+  "units": "mm",
+  "design": "GT10-R 1:10 printed touring-car prototype",
+  "notice": "Watertight mesh validation is not physical print validation. No physical prototype has been printed or driven in this design pass.",
+  "print_area_mm": [
+    230.0,
+    230.0
+  ],
+  "parts": {
+    "deck": {
+      "file": "CH01_Main_Deck",
+      "label": "主甲板（含电机鞍座与舵机架）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#39434d",
+      "world_bbox_mm": [
+        -88.0,
+        6.0,
+        -68.0,
+        88.0,
+        54.5,
+        68.0
+      ],
+      "world_volume_mm3": 150262.018,
+      "world_area_mm2": 59703.081,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 1310,
+        "triangles": 2672,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -26,
+        "bounds_mm": [
+          [
+            -88.0,
+            -68.0,
+            0.0
+          ],
+          [
+            88.0,
+            68.0,
+            48.5
+          ]
+        ],
+        "extents_mm": [
+          176.0,
+          136.0,
+          48.5
+        ],
+        "volume_mm3": 150262.019,
+        "area_mm2": 59703.081,
+        "print_height_mm": 48.5
+      },
+      "stl_sha256": "3976d1250e95dc9b206f96304e75cea5d482b8ebd2b09c9258aa6ba11091c6bd",
+      "stl_bytes": 133684
+    },
+    "front_subframe": {
+      "file": "F01_Front_Subframe",
+      "label": "前副车架（左右摆臂销座/差速器轴承座/避震塔）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        88.0,
+        6.0,
+        -68.0,
+        166.5,
+        82.0,
+        68.0
+      ],
+      "world_volume_mm3": 86234.461,
+      "world_area_mm2": 38667.592,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 1682,
+        "triangles": 3424,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -30,
+        "bounds_mm": [
+          [
+            -39.25,
+            -68.0,
+            0.0
+          ],
+          [
+            39.25,
+            68.0,
+            76.0
+          ]
+        ],
+        "extents_mm": [
+          78.5,
+          136.0,
+          76.0
+        ],
+        "volume_mm3": 86234.461,
+        "area_mm2": 38667.592,
+        "print_height_mm": 76.0
+      },
+      "stl_sha256": "a812a4b69c7202ad65fbac70698a33e66721e2881faab219d074d1d1c85baee4",
+      "stl_bytes": 171284
+    },
+    "rear_subframe": {
+      "file": "R01_Rear_Subframe",
+      "label": "后副车架（左右摆臂销座/差速器轴承座/避震塔）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        -166.5,
+        6.0,
+        -68.0,
+        -88.0,
+        82.0,
+        68.0
+      ],
+      "world_volume_mm3": 85956.303,
+      "world_area_mm2": 38390.909,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 1538,
+        "triangles": 3132,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -28,
+        "bounds_mm": [
+          [
+            -39.25,
+            -68.0,
+            0.0
+          ],
+          [
+            39.25,
+            68.0,
+            76.0
+          ]
+        ],
+        "extents_mm": [
+          78.5,
+          136.0,
+          76.0
+        ],
+        "volume_mm3": 85956.303,
+        "area_mm2": 38390.909,
+        "print_height_mm": 76.0
+      },
+      "stl_sha256": "6923cb7f776dbfc5d89467f86c0a7db510d845e7945b383e82382872f88be8c4",
+      "stl_bytes": 156684
+    },
+    "splice": {
+      "file": "CH02_Splice_Bar",
+      "label": "侧向拼接条",
+      "quantity": 4,
+      "material": "PETG / PA6-CF",
+      "color": "#52606d",
+      "world_bbox_mm": [
+        -16.0,
+        0.0,
+        0.0,
+        16.0,
+        16.0,
+        4.0
+      ],
+      "world_volume_mm3": 1980.015,
+      "world_area_mm2": 1456.812,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 136,
+        "triangles": 276,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -2,
+        "bounds_mm": [
+          [
+            -16.0,
+            -8.0,
+            0.0
+          ],
+          [
+            16.0,
+            8.0,
+            4.0
+          ]
+        ],
+        "extents_mm": [
+          32.0,
+          16.0,
+          4.0
+        ],
+        "volume_mm3": 1980.015,
+        "area_mm2": 1456.812,
+        "print_height_mm": 4.0
+      },
+      "stl_sha256": "438c5b999142b6530711b50de201f4961b4cccc3205490b7b31dd36ae5807ec3",
+      "stl_bytes": 13884
+    },
+    "lower_FR": {
+      "file": "SU01A_Lower_Front_R",
+      "label": "前下A臂（右，整体球铰座）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        102.0,
+        14.0,
+        42.5,
+        155.0,
+        28.5,
+        80.0
+      ],
+      "world_volume_mm3": 5537.375,
+      "world_area_mm2": 3751.29,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 1763,
+        "triangles": 3534,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -4,
+        "bounds_mm": [
+          [
+            -26.5,
+            -18.75,
+            0.0
+          ],
+          [
+            26.5,
+            18.75,
+            14.5
+          ]
+        ],
+        "extents_mm": [
+          53.0,
+          37.5,
+          14.5
+        ],
+        "volume_mm3": 5537.374,
+        "area_mm2": 3751.29,
+        "print_height_mm": 14.5
+      },
+      "stl_sha256": "696224fd51453b4b7f21ed4b283de7826add39568e1fc0a23b59714d206bbf59",
+      "stl_bytes": 176784
+    },
+    "lower_FL": {
+      "file": "SU01A_Lower_Front_L",
+      "label": "前下A臂（左，整体球铰座）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        102.0,
+        14.0,
+        -80.0,
+        155.0,
+        28.5,
+        -42.5
+      ],
+      "world_volume_mm3": 5537.375,
+      "world_area_mm2": 3751.29,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 1763,
+        "triangles": 3534,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -4,
+        "bounds_mm": [
+          [
+            -26.5,
+            -18.75,
+            0.0
+          ],
+          [
+            26.5,
+            18.75,
+            14.5
+          ]
+        ],
+        "extents_mm": [
+          53.0,
+          37.5,
+          14.5
+        ],
+        "volume_mm3": 5537.374,
+        "area_mm2": 3751.29,
+        "print_height_mm": 14.5
+      },
+      "stl_sha256": "c3ca78ac7fe3175fae4d242883dd99a274ce9b5e3376092aef74ec21457a5480",
+      "stl_bytes": 176784
+    },
+    "lower_RR": {
+      "file": "SU01B_Lower_Rear_R",
+      "label": "后下A臂（右，X向铰轴）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        -155.0,
+        14.0,
+        42.5,
+        -102.0,
+        28.5,
+        80.0
+      ],
+      "world_volume_mm3": 5638.293,
+      "world_area_mm2": 3715.041,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 822,
+        "triangles": 1656,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -6,
+        "bounds_mm": [
+          [
+            -26.5,
+            -18.75,
+            0.0
+          ],
+          [
+            26.5,
+            18.75,
+            14.5
+          ]
+        ],
+        "extents_mm": [
+          53.0,
+          37.5,
+          14.5
+        ],
+        "volume_mm3": 5638.292,
+        "area_mm2": 3715.041,
+        "print_height_mm": 14.5
+      },
+      "stl_sha256": "12ade04e72928a1dddcc027793ba70097419786f521a539bb484a244d1988359",
+      "stl_bytes": 82884
+    },
+    "lower_RL": {
+      "file": "SU01B_Lower_Rear_L",
+      "label": "后下A臂（左，X向铰轴）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        -155.0,
+        14.0,
+        -80.0,
+        -102.0,
+        28.5,
+        -42.5
+      ],
+      "world_volume_mm3": 5638.293,
+      "world_area_mm2": 3715.041,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 822,
+        "triangles": 1656,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -6,
+        "bounds_mm": [
+          [
+            -26.5,
+            -18.75,
+            0.0
+          ],
+          [
+            26.5,
+            18.75,
+            14.5
+          ]
+        ],
+        "extents_mm": [
+          53.0,
+          37.5,
+          14.5
+        ],
+        "volume_mm3": 5638.292,
+        "area_mm2": 3715.041,
+        "print_height_mm": 14.5
+      },
+      "stl_sha256": "64b1ae8469640e9b6ae3ec9486adcf94ce05aa93f887f5a33c30486ad9a1d9a5",
+      "stl_bytes": 82884
+    },
+    "upper_FR": {
+      "file": "SU02A_Upper_Front_R",
+      "label": "前上A臂（右，整体球铰座）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        102.5,
+        36.0,
+        37.8,
+        154.5,
+        48.0,
+        75.0
+      ],
+      "world_volume_mm3": 3883.712,
+      "world_area_mm2": 2964.861,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 1545,
+        "triangles": 3094,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -2,
+        "bounds_mm": [
+          [
+            -26.0,
+            -18.6,
+            0.0
+          ],
+          [
+            26.0,
+            18.6,
+            12.0
+          ]
+        ],
+        "extents_mm": [
+          52.0,
+          37.2,
+          12.0
+        ],
+        "volume_mm3": 3883.712,
+        "area_mm2": 2964.861,
+        "print_height_mm": 12.0
+      },
+      "stl_sha256": "0313dbcfca5db174830b2b7699fb72192837f51db18d8577da8c0b2524ba5dd5",
+      "stl_bytes": 154784
+    },
+    "upper_FL": {
+      "file": "SU02A_Upper_Front_L",
+      "label": "前上A臂（左，整体球铰座）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        102.5,
+        36.0,
+        -75.0,
+        154.5,
+        48.0,
+        -37.8
+      ],
+      "world_volume_mm3": 3883.712,
+      "world_area_mm2": 2964.861,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 1545,
+        "triangles": 3094,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -2,
+        "bounds_mm": [
+          [
+            -26.0,
+            -18.6,
+            0.0
+          ],
+          [
+            26.0,
+            18.6,
+            12.0
+          ]
+        ],
+        "extents_mm": [
+          52.0,
+          37.2,
+          12.0
+        ],
+        "volume_mm3": 3883.712,
+        "area_mm2": 2964.861,
+        "print_height_mm": 12.0
+      },
+      "stl_sha256": "cf1c13a4b50af85c02d1ba04376f2f64faa3199fc409f6ff84954245be0e248a",
+      "stl_bytes": 154784
+    },
+    "upper_RR": {
+      "file": "SU02B_Upper_Rear_R",
+      "label": "后上A臂（右，X向铰轴）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        -154.5,
+        36.5,
+        37.8,
+        -102.5,
+        47.5,
+        74.5
+      ],
+      "world_volume_mm3": 3820.559,
+      "world_area_mm2": 2875.729,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 604,
+        "triangles": 1216,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -4,
+        "bounds_mm": [
+          [
+            -26.0,
+            -18.35,
+            0.0
+          ],
+          [
+            26.0,
+            18.35,
+            11.0
+          ]
+        ],
+        "extents_mm": [
+          52.0,
+          36.7,
+          11.0
+        ],
+        "volume_mm3": 3820.559,
+        "area_mm2": 2875.729,
+        "print_height_mm": 11.0
+      },
+      "stl_sha256": "dc6e4ec7431c49500a4bc21ead541f426e81f722498f030f914219c8676fd319",
+      "stl_bytes": 60884
+    },
+    "upper_RL": {
+      "file": "SU02B_Upper_Rear_L",
+      "label": "后上A臂（左，X向铰轴）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        -154.5,
+        36.5,
+        -74.5,
+        -102.5,
+        47.5,
+        -37.8
+      ],
+      "world_volume_mm3": 3820.559,
+      "world_area_mm2": 2875.729,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 604,
+        "triangles": 1216,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -4,
+        "bounds_mm": [
+          [
+            -26.0,
+            -18.35,
+            0.0
+          ],
+          [
+            26.0,
+            18.35,
+            11.0
+          ]
+        ],
+        "extents_mm": [
+          52.0,
+          36.7,
+          11.0
+        ],
+        "volume_mm3": 3820.559,
+        "area_mm2": 2875.729,
+        "print_height_mm": 11.0
+      },
+      "stl_sha256": "27454baf1a6554641182330927fc24ae284c59d0c878e3ec0bcc41a612a640e2",
+      "stl_bytes": 60884
+    },
+    "upright_FR": {
+      "file": "SU03_Front_Upright_R",
+      "label": "前转向节（右，双整体球头）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        120.0,
+        15.0,
+        62.0,
+        145.0,
+        47.0,
+        79.0
+      ],
+      "world_volume_mm3": 3775.084,
+      "world_area_mm2": 2682.398,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 2809,
+        "triangles": 5626,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -4,
+        "bounds_mm": [
+          [
+            -12.5,
+            -16.0,
+            0.0
+          ],
+          [
+            12.5,
+            16.0,
+            17.0
+          ]
+        ],
+        "extents_mm": [
+          25.0,
+          32.0,
+          17.0
+        ],
+        "volume_mm3": 3775.084,
+        "area_mm2": 2682.398,
+        "print_height_mm": 17.0
+      },
+      "stl_sha256": "d2c2c8d6e77f38a15d87eb9e5696725cd92e75b289c2b15cf77407fac882b406",
+      "stl_bytes": 281384
+    },
+    "upright_FL": {
+      "file": "SU04_Front_Upright_L",
+      "label": "前转向节（左，双整体球头）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        120.0,
+        15.0,
+        -79.0,
+        145.0,
+        47.0,
+        -62.0
+      ],
+      "world_volume_mm3": 3775.084,
+      "world_area_mm2": 2682.398,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 2809,
+        "triangles": 5626,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -4,
+        "bounds_mm": [
+          [
+            -12.5,
+            -16.0,
+            0.0
+          ],
+          [
+            12.5,
+            16.0,
+            17.0
+          ]
+        ],
+        "extents_mm": [
+          25.0,
+          32.0,
+          17.0
+        ],
+        "volume_mm3": 3775.084,
+        "area_mm2": 2682.398,
+        "print_height_mm": 17.0
+      },
+      "stl_sha256": "2cc07efb4afef42b18abdb8c9d108e5ee035a834730eb3e5947adeb5883821c6",
+      "stl_bytes": 281384
+    },
+    "upright_RR": {
+      "file": "SU05_Rear_Upright_R",
+      "label": "后转向节（右）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        -137.0,
+        15.0,
+        62.0,
+        -120.0,
+        47.0,
+        79.0
+      ],
+      "world_volume_mm3": 3074.177,
+      "world_area_mm2": 2241.593,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 682,
+        "triangles": 1372,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -4,
+        "bounds_mm": [
+          [
+            -8.5,
+            -16.0,
+            0.0
+          ],
+          [
+            8.5,
+            16.0,
+            17.0
+          ]
+        ],
+        "extents_mm": [
+          17.0,
+          32.0,
+          17.0
+        ],
+        "volume_mm3": 3074.177,
+        "area_mm2": 2241.593,
+        "print_height_mm": 17.0
+      },
+      "stl_sha256": "d95f04fb54338c5258d91217ed291fcf3e8bfffd0833cae4db1582dae3aaddb8",
+      "stl_bytes": 68684
+    },
+    "upright_RL": {
+      "file": "SU06_Rear_Upright_L",
+      "label": "后转向节（左）",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#888888",
+      "world_bbox_mm": [
+        -137.0,
+        15.0,
+        -79.0,
+        -120.0,
+        47.0,
+        -62.0
+      ],
+      "world_volume_mm3": 3074.177,
+      "world_area_mm2": 2241.593,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 682,
+        "triangles": 1372,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -4,
+        "bounds_mm": [
+          [
+            -8.5,
+            -16.0,
+            0.0
+          ],
+          [
+            8.5,
+            16.0,
+            17.0
+          ]
+        ],
+        "extents_mm": [
+          17.0,
+          32.0,
+          17.0
+        ],
+        "volume_mm3": 3074.177,
+        "area_mm2": 2241.593,
+        "print_height_mm": 17.0
+      },
+      "stl_sha256": "6b50756d29061ffb5c563c57ab64c53680ce0afe8236704b4d52ea90f7174ab3",
+      "stl_bytes": 68684
+    },
+    "bellcrank": {
+      "file": "ST01_Bellcrank",
+      "label": "转向钟形曲柄",
+      "quantity": 1,
+      "material": "PA6-CF / PETG-CF",
+      "color": "#d34a36",
+      "world_bbox_mm": [
+        88.6,
+        18.3,
+        -29.4,
+        111.5,
+        23.7,
+        19.4
+      ],
+      "world_volume_mm3": 1745.046,
+      "world_area_mm2": 1543.038,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 682,
+        "triangles": 1376,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -6,
+        "bounds_mm": [
+          [
+            -11.45,
+            -24.4,
+            0.0
+          ],
+          [
+            11.45,
+            24.4,
+            5.4
+          ]
+        ],
+        "extents_mm": [
+          22.9,
+          48.8,
+          5.4
+        ],
+        "volume_mm3": 1745.046,
+        "area_mm2": 1543.038,
+        "print_height_mm": 5.4
+      },
+      "stl_sha256": "0c6e67cb224f34bdeca68f43ae04cace869c904ed10f3bb8dfecbcb5a221c1cf",
+      "stl_bytes": 68884
+    },
+    "rim": {
+      "file": "WH01_Rim_52x26",
+      "label": "轮辋 52×26 mm（10辐、12 mm六角榫槽、+3 mm）",
+      "quantity": 4,
+      "material": "PETG / PA6-CF / 韧性树脂",
+      "color": "#b58a48",
+      "world_bbox_mm": [
+        -26.0,
+        -26.0,
+        0.0,
+        26.0,
+        26.0,
+        26.0
+      ],
+      "world_volume_mm3": 18961.122,
+      "world_area_mm2": 13120.292,
+      "world_bodies": 1,
+      "mesh": {
+        "vertices": 1380,
+        "triangles": 2800,
+        "watertight": true,
+        "winding_consistent": true,
+        "volume_positive": true,
+        "components": 1,
+        "euler": -20,
+        "bounds_mm": [
+          [
+            -26.0,
+            -26.0,
+            0.0
+          ],
+          [
+            26.0,
+            26.0,
+            26.0
+          ]
+        ],
+        "extents_mm": [
+          52.0,
+          52.0,
+          26.0
+        ],
+        "volume_mm3": 18961.123,
+        "area_mm2": 13120.292,
+        "print_height_mm": 26.0
+      },
+      "stl_sha256": "8c72fec4f41abc6cdb206a051634d889ffd61a7679094d9a3ac4f474ab78baad",
+      "stl_bytes": 140084
+    }
+  },
+  "printed_quantities_total": 24,
+  "unique_print_files": 18,
+  "plates": [
+    {
+      "file": "GT10_Plate_01_Deck_230x230.3mf",
+      "objects": 1,
+      "geometries": 1,
+      "watertight": true,
+      "bounds": [
+        [
+          27.0,
+          47.0,
+          0.0
+        ],
+        [
+          203.0,
+          183.0,
+          48.5
+        ]
+      ],
+      "extents": [
+        176.0,
+        136.0,
+        48.5
+      ],
+      "bytes": 23866,
+      "sha256": "f4380f855c778bfe67920e329e75cc7607533caa78026b046ca9bea4ab713074",
+      "description": "Chassis deck with motor saddles and servo shelf"
+    },
+    {
+      "file": "GT10_Plate_02_Subframes_230x230.3mf",
+      "objects": 2,
+      "geometries": 2,
+      "watertight": true,
+      "bounds": [
+        [
+          30.75,
+          47.0,
+          0.0
+        ],
+        [
+          203.25,
+          183.0,
+          76.0
+        ]
+      ],
+      "extents": [
+        172.5,
+        136.0,
+        76.0
+      ],
+      "bytes": 56208,
+      "sha256": "471b791363ef902361d3a115752a14e954c30267aaee01fb19615777f590604e",
+      "description": "Suspension pivots, damper towers and differential cradles"
+    },
+    {
+      "file": "GT10_Plate_03_Arms_Uprights_230x230.3mf",
+      "objects": 12,
+      "geometries": 12,
+      "watertight": true,
+      "bounds": [
+        [
+          38.5,
+          19.25,
+          0.0
+        ],
+        [
+          219.5,
+          189.35,
+          17.0
+        ]
+      ],
+      "extents": [
+        181.0,
+        170.1,
+        17.0
+      ],
+      "bytes": 304524,
+      "sha256": "feb2f714d60fa156cf73509ba81048babcfbfc109bf7eea2eb9fd73e6635bd83",
+      "description": "Eight wishbones and four uprights"
+    },
+    {
+      "file": "GT10_Plate_04_Rims_Bellcrank_Splices_230x230.3mf",
+      "objects": 9,
+      "geometries": 9,
+      "watertight": true,
+      "bounds": [
+        [
+          29.0,
+          29.0,
+          0.0
+        ],
+        [
+          221.0,
+          184.4,
+          26.0
+        ]
+      ],
+      "extents": [
+        192.0,
+        155.4,
+        26.0
+      ],
+      "bytes": 109656,
+      "sha256": "3bdccdccac791e02d244ea601e6805a8de78ac77cf370040d6538a18d5848ebd",
+      "description": "Four rims, steering bellcrank, four splice bars"
+    }
+  ],
+  "print_orientation": "Flat plates/arms/bellcrank rotated +90deg about X so world +Y becomes build +Z. Subframes similarly base-down with towers upright. Uprights and rims keep world/local +Z as print +Z. Every mesh is footprint-centred with minimum Z=0."
+}
